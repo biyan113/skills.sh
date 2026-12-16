@@ -1,21 +1,437 @@
 {
-  "timestamp": "2026-12-15T00:26:14Z",
-  "count": 185,
+  "timestamp": "2026-12-16T01:52:30Z",
+  "count": 179,
   "rows": [
     {
       "rank": null,
-      "skill_name": "agent-wrapped",
-      "owner_repo": "heygen-com/hyperframes",
+      "skill_name": "verification-before-completion",
+      "owner_repo": "obra/superpowers",
       "installs": null,
-      "page_url": "https://skills.sh/heygen-com/hyperframes/agent-wrapped",
+      "page_url": "https://skills.sh/obra/superpowers/verification-before-completion",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "gh-issue-sync",
-      "owner_repo": "mitsuhiko/gh-issue-sync",
+      "skill_name": "ci-cd-security",
+      "owner_repo": "superagent-ai/skills",
       "installs": null,
-      "page_url": "https://skills.sh/mitsuhiko/gh-issue-sync/gh-issue-sync",
+      "page_url": "https://skills.sh/superagent-ai/skills/ci-cd-security",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "skill-security",
+      "owner_repo": "superagent-ai/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/superagent-ai/skills/skill-security",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "typescript-advanced-types",
+      "owner_repo": "wshobson/agents",
+      "installs": null,
+      "page_url": "https://skills.sh/wshobson/agents/typescript-advanced-types",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "architecture-decision-records",
+      "owner_repo": "wshobson/agents",
+      "installs": null,
+      "page_url": "https://skills.sh/wshobson/agents/architecture-decision-records",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "react-doctor",
+      "owner_repo": "millionco/react-doctor",
+      "installs": null,
+      "page_url": "https://skills.sh/millionco/react-doctor/react-doctor",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "project-architecture",
+      "owner_repo": "c3sc0-v4113/scaffold",
+      "installs": null,
+      "page_url": "https://skills.sh/c3sc0-v4113/scaffold/project-architecture",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "ea",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/ea",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "shadcn",
+      "owner_repo": "shadcn-ui/ui",
+      "installs": null,
+      "page_url": "https://skills.sh/shadcn-ui/ui/shadcn",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "systematic-debugging",
+      "owner_repo": "obra/superpowers",
+      "installs": null,
+      "page_url": "https://skills.sh/obra/superpowers/systematic-debugging",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "vitest",
+      "owner_repo": "pproenca/dot-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/pproenca/dot-skills/vitest",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "cloud-sandbox",
+      "owner_repo": "whytryharder/superpowers",
+      "installs": null,
+      "page_url": "https://skills.sh/whytryharder/superpowers/cloud-sandbox",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "next-cache-components-optimizer",
+      "owner_repo": "vercel/next.js",
+      "installs": null,
+      "page_url": "https://skills.sh/vercel/next.js/next-cache-components-optimizer",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "next-dev-loop",
+      "owner_repo": "vercel/next.js",
+      "installs": null,
+      "page_url": "https://skills.sh/vercel/next.js/next-dev-loop",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "playwright-cli",
+      "owner_repo": "microsoft/playwright-cli",
+      "installs": null,
+      "page_url": "https://skills.sh/microsoft/playwright-cli/playwright-cli",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "playwright-best-practices",
+      "owner_repo": "currents-dev/playwright-best-practices-skill",
+      "installs": null,
+      "page_url": "https://skills.sh/currents-dev/playwright-best-practices-skill/playwright-best-practices",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "roblox-ui",
+      "owner_repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/roblox-ui",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "react-router",
+      "owner_repo": "remix-run/react-router",
+      "installs": null,
+      "page_url": "https://skills.sh/remix-run/react-router/react-router",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "game-ui-ux",
+      "owner_repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/game-ui-ux",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "herdr",
+      "owner_repo": "herdrdev/herdr",
+      "installs": null,
+      "page_url": "https://skills.sh/herdrdev/herdr/herdr",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "next-cache-components-adoption",
+      "owner_repo": "vercel/next.js",
+      "installs": null,
+      "page_url": "https://skills.sh/vercel/next.js/next-cache-components-adoption",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "astro",
+      "owner_repo": "astrolicious/agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/astrolicious/agent-skills/astro",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "roblox-luau",
+      "owner_repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/roblox-luau",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "mcp-builder",
+      "owner_repo": "anthropics/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/anthropics/skills/mcp-builder",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "itch-publish",
+      "owner_repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/itch-publish",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "vercel-react-best-practices",
+      "owner_repo": "vercel-labs/agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "vercel-composition-patterns",
+      "owner_repo": "vercel-labs/agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/vercel-labs/agent-skills/vercel-composition-patterns",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "game-feel",
+      "owner_repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/game-feel",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "motion-framer",
+      "owner_repo": "freshtechbro/claudedesignskills",
+      "installs": null,
+      "page_url": "https://skills.sh/freshtechbro/claudedesignskills/motion-framer",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "roblox-characters",
+      "owner_repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/roblox-characters",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "code-review-and-quality",
+      "owner_repo": "addyosmani/agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/addyosmani/agent-skills/code-review-and-quality",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "theme-factory",
+      "owner_repo": "anthropics/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/anthropics/skills/theme-factory",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "godot-gdscript",
+      "owner_repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/godot-gdscript",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "tanstack-query",
+      "owner_repo": "pproenca/dot-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/pproenca/dot-skills/tanstack-query",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "webapp-testing",
+      "owner_repo": "anthropics/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/anthropics/skills/webapp-testing",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "performance-optimization",
+      "owner_repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/performance-optimization",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "audio-design",
+      "owner_repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/audio-design",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "write-stories",
+      "owner_repo": "storybookjs/storybook",
+      "installs": null,
+      "page_url": "https://skills.sh/storybookjs/storybook/write-stories",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "component-docs",
+      "owner_repo": "storybookjs/storybook",
+      "installs": null,
+      "page_url": "https://skills.sh/storybookjs/storybook/component-docs",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "executing-plans",
+      "owner_repo": "obra/superpowers",
+      "installs": null,
+      "page_url": "https://skills.sh/obra/superpowers/executing-plans",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "writing-skills",
+      "owner_repo": "obra/superpowers",
+      "installs": null,
+      "page_url": "https://skills.sh/obra/superpowers/writing-skills",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "dispatching-parallel-agents",
+      "owner_repo": "obra/superpowers",
+      "installs": null,
+      "page_url": "https://skills.sh/obra/superpowers/dispatching-parallel-agents",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "asc-shots-pipeline",
+      "owner_repo": "rorkai/app-store-connect-cli-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/rorkai/app-store-connect-cli-skills/asc-shots-pipeline",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "brainstorming",
+      "owner_repo": "obra/superpowers",
+      "installs": null,
+      "page_url": "https://skills.sh/obra/superpowers/brainstorming",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "algorithmic-art",
+      "owner_repo": "anthropics/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/anthropics/skills/algorithmic-art",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "karpathy-guidelines",
+      "owner_repo": "multica-ai/andrej-karpathy-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/multica-ai/andrej-karpathy-skills/karpathy-guidelines",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "remotion-render",
+      "owner_repo": "101-skills/superpowers",
+      "installs": null,
+      "page_url": "https://skills.sh/101-skills/superpowers/remotion-render",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "vue-best-practices",
+      "owner_repo": "vuejs-ai/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/vuejs-ai/skills/vue-best-practices",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "test-driven-development",
+      "owner_repo": "obra/superpowers",
+      "installs": null,
+      "page_url": "https://skills.sh/obra/superpowers/test-driven-development",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "code-simplification",
+      "owner_repo": "addyosmani/agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/addyosmani/agent-skills/code-simplification",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "test-driven-development",
+      "owner_repo": "addyosmani/agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/addyosmani/agent-skills/test-driven-development",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "brand-guidelines",
+      "owner_repo": "anthropics/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/anthropics/skills/brand-guidelines",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "doc-coauthoring",
+      "owner_repo": "anthropics/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/anthropics/skills/doc-coauthoring",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "internal-comms",
+      "owner_repo": "anthropics/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/anthropics/skills/internal-comms",
       "category": "hot"
     },
     {
@@ -28,18 +444,18 @@
     },
     {
       "rank": null,
-      "skill_name": "nx-workspace",
-      "owner_repo": "nrwl/nx-ai-agents-config",
+      "skill_name": "antislop-ui",
+      "owner_repo": "miqdadbadjuber/anti-slop",
       "installs": null,
-      "page_url": "https://skills.sh/nrwl/nx-ai-agents-config/nx-workspace",
+      "page_url": "https://skills.sh/miqdadbadjuber/anti-slop/antislop-ui",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "design-doc-mermaid",
-      "owner_repo": "spillwavesolutions/design-doc-mermaid",
+      "skill_name": "discernment-nudge",
+      "owner_repo": "anthropics/skills",
       "installs": null,
-      "page_url": "https://skills.sh/spillwavesolutions/design-doc-mermaid/design-doc-mermaid",
+      "page_url": "https://skills.sh/anthropics/skills/discernment-nudge",
       "category": "hot"
     },
     {
@@ -52,6 +468,54 @@
     },
     {
       "rank": null,
+      "skill_name": "add-analytics-instrumentation",
+      "owner_repo": "amplitude/mcp-marketplace",
+      "installs": null,
+      "page_url": "https://skills.sh/amplitude/mcp-marketplace/add-analytics-instrumentation",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "academy-guide",
+      "owner_repo": "anthropics/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/anthropics/skills/academy-guide",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "design-doc-mermaid",
+      "owner_repo": "spillwavesolutions/design-doc-mermaid",
+      "installs": null,
+      "page_url": "https://skills.sh/spillwavesolutions/design-doc-mermaid/design-doc-mermaid",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "antislop-layoutmobile",
+      "owner_repo": "miqdadbadjuber/anti-slop",
+      "installs": null,
+      "page_url": "https://skills.sh/miqdadbadjuber/anti-slop/antislop-layoutmobile",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "discover-analytics-patterns",
+      "owner_repo": "amplitude/mcp-marketplace",
+      "installs": null,
+      "page_url": "https://skills.sh/amplitude/mcp-marketplace/discover-analytics-patterns",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "nx-workspace",
+      "owner_repo": "nrwl/nx-ai-agents-config",
+      "installs": null,
+      "page_url": "https://skills.sh/nrwl/nx-ai-agents-config/nx-workspace",
+      "category": "hot"
+    },
+    {
+      "rank": null,
       "skill_name": "instrument-events",
       "owner_repo": "amplitude/mcp-marketplace",
       "installs": null,
@@ -60,546 +524,98 @@
     },
     {
       "rank": null,
-      "skill_name": "k2f-company-deck",
-      "owner_repo": "suzheng/k2f",
+      "skill_name": "wecomcli-message",
+      "owner_repo": "wecomteam/wecom-cli",
       "installs": null,
-      "page_url": "https://skills.sh/suzheng/k2f/k2f-company-deck",
+      "page_url": "https://skills.sh/wecomteam/wecom-cli/wecomcli-message",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "k2f-flyer",
-      "owner_repo": "suzheng/k2f",
+      "skill_name": "taste-design",
+      "owner_repo": "google-labs-code/stitch-skills",
       "installs": null,
-      "page_url": "https://skills.sh/suzheng/k2f/k2f-flyer",
+      "page_url": "https://skills.sh/google-labs-code/stitch-skills/taste-design",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "k2f-aesthetic-ms-word",
-      "owner_repo": "suzheng/k2f",
+      "skill_name": "wecomcli-sheet",
+      "owner_repo": "wecomteam/wecom-cli",
       "installs": null,
-      "page_url": "https://skills.sh/suzheng/k2f/k2f-aesthetic-ms-word",
+      "page_url": "https://skills.sh/wecomteam/wecom-cli/wecomcli-sheet",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "notion-api",
-      "owner_repo": "intellectronica/agent-skills",
+      "skill_name": "vue-pinia-best-practices",
+      "owner_repo": "vuejs-ai/skills",
       "installs": null,
-      "page_url": "https://skills.sh/intellectronica/agent-skills/notion-api",
+      "page_url": "https://skills.sh/vuejs-ai/skills/vue-pinia-best-practices",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "game-loop",
-      "owner_repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "skill_name": "vue-testing-best-practices",
+      "owner_repo": "vuejs-ai/skills",
       "installs": null,
-      "page_url": "https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/game-loop",
+      "page_url": "https://skills.sh/vuejs-ai/skills/vue-testing-best-practices",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "k2f-resume",
-      "owner_repo": "suzheng/k2f",
+      "skill_name": "diagnosing-superpowers",
+      "owner_repo": "obra/superpowers",
       "installs": null,
-      "page_url": "https://skills.sh/suzheng/k2f/k2f-resume",
+      "page_url": "https://skills.sh/obra/superpowers/diagnosing-superpowers",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "k2f-cv",
-      "owner_repo": "suzheng/k2f",
+      "skill_name": "canvas-design",
+      "owner_repo": "anthropics/skills",
       "installs": null,
-      "page_url": "https://skills.sh/suzheng/k2f/k2f-cv",
+      "page_url": "https://skills.sh/anthropics/skills/canvas-design",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "game-visuals",
-      "owner_repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "skill_name": "xlsx",
+      "owner_repo": "anthropics/skills",
       "installs": null,
-      "page_url": "https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/game-visuals",
+      "page_url": "https://skills.sh/anthropics/skills/xlsx",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "k2f-sales-deck",
-      "owner_repo": "suzheng/k2f",
+      "skill_name": "ponytail-audit",
+      "owner_repo": "dietrichgebert/ponytail",
       "installs": null,
-      "page_url": "https://skills.sh/suzheng/k2f/k2f-sales-deck",
+      "page_url": "https://skills.sh/dietrichgebert/ponytail/ponytail-audit",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "ui-journey-review",
-      "owner_repo": "biasia/ui-journey-review",
+      "skill_name": "spec-driven-development",
+      "owner_repo": "addyosmani/agent-skills",
       "installs": null,
-      "page_url": "https://skills.sh/biasia/ui-journey-review/ui-journey-review",
+      "page_url": "https://skills.sh/addyosmani/agent-skills/spec-driven-development",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "web-game-playtest",
-      "owner_repo": "gamedev-skills/awesome-gamedev-agent-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills/web-game-playtest",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "deepline-plays-review",
-      "owner_repo": "site/code.deepline.com",
-      "installs": null,
-      "page_url": "https://skills.sh/site/code.deepline.com/deepline-plays-review",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "k2f-conference-handout",
-      "owner_repo": "suzheng/k2f",
-      "installs": null,
-      "page_url": "https://skills.sh/suzheng/k2f/k2f-conference-handout",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "brainstorm",
-      "owner_repo": "fabricioveronez/harness-publico",
-      "installs": null,
-      "page_url": "https://skills.sh/fabricioveronez/harness-publico/brainstorm",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "market-research",
-      "owner_repo": "affaan-m/ecc",
-      "installs": null,
-      "page_url": "https://skills.sh/affaan-m/ecc/market-research",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "threejs-image-generator",
-      "owner_repo": "majidmanzarpour/threejs-game-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/majidmanzarpour/threejs-game-skills/threejs-image-generator",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "roblox-3d-model",
-      "owner_repo": "syphodev-yt/roblox-ai-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/syphodev-yt/roblox-ai-skills/roblox-3d-model",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "roblox-game-ideas",
-      "owner_repo": "syphodev-yt/roblox-ai-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/syphodev-yt/roblox-ai-skills/roblox-game-ideas",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "bootstrap-vite",
-      "owner_repo": "twbs/bootstrap",
-      "installs": null,
-      "page_url": "https://skills.sh/twbs/bootstrap/bootstrap-vite",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "roblox-game-health",
-      "owner_repo": "syphodev-yt/roblox-ai-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/syphodev-yt/roblox-ai-skills/roblox-game-health",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "obsidian-brain",
-      "owner_repo": "syphodev-yt/roblox-ai-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/syphodev-yt/roblox-ai-skills/obsidian-brain",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "resume-bullet-writer",
-      "owner_repo": "paramchoudhary/resumeskills",
-      "installs": null,
-      "page_url": "https://skills.sh/paramchoudhary/resumeskills/resume-bullet-writer",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "roblox-vfx",
-      "owner_repo": "syphodev-yt/roblox-ai-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/syphodev-yt/roblox-ai-skills/roblox-vfx",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "gws-slides",
+      "skill_name": "gws-sheets-read",
       "owner_repo": "googleworkspace/cli",
       "installs": null,
-      "page_url": "https://skills.sh/googleworkspace/cli/gws-slides",
+      "page_url": "https://skills.sh/googleworkspace/cli/gws-sheets-read",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "roblox-market-research",
-      "owner_repo": "syphodev-yt/roblox-ai-skills",
+      "skill_name": "claude-api",
+      "owner_repo": "anthropics/skills",
       "installs": null,
-      "page_url": "https://skills.sh/syphodev-yt/roblox-ai-skills/roblox-market-research",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "roblox-build-orchestrator",
-      "owner_repo": "syphodev-yt/roblox-ai-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/syphodev-yt/roblox-ai-skills/roblox-build-orchestrator",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "bootstrap-webpack",
-      "owner_repo": "twbs/bootstrap",
-      "installs": null,
-      "page_url": "https://skills.sh/twbs/bootstrap/bootstrap-webpack",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "roblox-liveops",
-      "owner_repo": "syphodev-yt/roblox-ai-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/syphodev-yt/roblox-ai-skills/roblox-liveops",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "create-roblox-game",
-      "owner_repo": "syphodev-yt/roblox-ai-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/syphodev-yt/roblox-ai-skills/create-roblox-game",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "roblox-code",
-      "owner_repo": "syphodev-yt/roblox-ai-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/syphodev-yt/roblox-ai-skills/roblox-code",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "csharp-refactoring",
-      "owner_repo": "dotnet/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/csharp-refactoring",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "roblox-cutscene",
-      "owner_repo": "syphodev-yt/roblox-ai-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/syphodev-yt/roblox-ai-skills/roblox-cutscene",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "bootstrap-component",
-      "owner_repo": "twbs/bootstrap",
-      "installs": null,
-      "page_url": "https://skills.sh/twbs/bootstrap/bootstrap-component",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "roblox-animation",
-      "owner_repo": "syphodev-yt/roblox-ai-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/syphodev-yt/roblox-ai-skills/roblox-animation",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "bootstrap-v6-install",
-      "owner_repo": "twbs/bootstrap",
-      "installs": null,
-      "page_url": "https://skills.sh/twbs/bootstrap/bootstrap-v6-install",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "roblox-map",
-      "owner_repo": "syphodev-yt/roblox-ai-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/syphodev-yt/roblox-ai-skills/roblox-map",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "bootstrap-parcel",
-      "owner_repo": "twbs/bootstrap",
-      "installs": null,
-      "page_url": "https://skills.sh/twbs/bootstrap/bootstrap-parcel",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "roblox-ui",
-      "owner_repo": "syphodev-yt/roblox-ai-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/syphodev-yt/roblox-ai-skills/roblox-ui",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "bootstrap-color-system",
-      "owner_repo": "twbs/bootstrap",
-      "installs": null,
-      "page_url": "https://skills.sh/twbs/bootstrap/bootstrap-color-system",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "roblox-texture-gen",
-      "owner_repo": "syphodev-yt/roblox-ai-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/syphodev-yt/roblox-ai-skills/roblox-texture-gen",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "bootstrap-utility-api",
-      "owner_repo": "twbs/bootstrap",
-      "installs": null,
-      "page_url": "https://skills.sh/twbs/bootstrap/bootstrap-utility-api",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "delegate-setup",
-      "owner_repo": "amelnagdy/delegate-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/amelnagdy/delegate-skills/delegate-setup",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "codex-delegate",
-      "owner_repo": "amelnagdy/delegate-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/amelnagdy/delegate-skills/codex-delegate",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "roblox-tooling",
-      "owner_repo": "tabooharmony/roblox-brain",
-      "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-tooling",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "texture-driven-mesh-fitting",
-      "owner_repo": "roble3/cc-blender-skill",
-      "installs": null,
-      "page_url": "https://skills.sh/roble3/cc-blender-skill/texture-driven-mesh-fitting",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "editor",
-      "owner_repo": "makemyclip/editor",
-      "installs": null,
-      "page_url": "https://skills.sh/makemyclip/editor/editor",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "wireframe-to-3d",
-      "owner_repo": "roble3/cc-blender-skill",
-      "installs": null,
-      "page_url": "https://skills.sh/roble3/cc-blender-skill/wireframe-to-3d",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "roblox-studio-mcp",
-      "owner_repo": "tabooharmony/roblox-brain",
-      "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-studio-mcp",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "understand-chat",
-      "owner_repo": "egonex-ai/understand-anything",
-      "installs": null,
-      "page_url": "https://skills.sh/egonex-ai/understand-anything/understand-chat",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "understand-diff",
-      "owner_repo": "egonex-ai/understand-anything",
-      "installs": null,
-      "page_url": "https://skills.sh/egonex-ai/understand-anything/understand-diff",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "understand-dashboard",
-      "owner_repo": "egonex-ai/understand-anything",
-      "installs": null,
-      "page_url": "https://skills.sh/egonex-ai/understand-anything/understand-dashboard",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "texture-state-animation",
-      "owner_repo": "roble3/cc-blender-skill",
-      "installs": null,
-      "page_url": "https://skills.sh/roble3/cc-blender-skill/texture-state-animation",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "understand-figma",
-      "owner_repo": "egonex-ai/understand-anything",
-      "installs": null,
-      "page_url": "https://skills.sh/egonex-ai/understand-anything/understand-figma",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "understand-explain",
-      "owner_repo": "egonex-ai/understand-anything",
-      "installs": null,
-      "page_url": "https://skills.sh/egonex-ai/understand-anything/understand-explain",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "roblox-cloud",
-      "owner_repo": "tabooharmony/roblox-brain",
-      "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-cloud",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "roblox-growth",
-      "owner_repo": "tabooharmony/roblox-brain",
-      "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-growth",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "big-arrow",
-      "owner_repo": "franzenzenhofer/big-arrow-on-the-screen",
-      "installs": null,
-      "page_url": "https://skills.sh/franzenzenhofer/big-arrow-on-the-screen/big-arrow",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "terraform-skill",
-      "owner_repo": "antonbabenko/terraform-skill",
-      "installs": null,
-      "page_url": "https://skills.sh/antonbabenko/terraform-skill/terraform-skill",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "mcp-apps-builder",
-      "owner_repo": "mcp-use/mcp-use",
-      "installs": null,
-      "page_url": "https://skills.sh/mcp-use/mcp-use/mcp-apps-builder",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "understand-domain",
-      "owner_repo": "egonex-ai/understand-anything",
-      "installs": null,
-      "page_url": "https://skills.sh/egonex-ai/understand-anything/understand-domain",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "understand-onboard",
-      "owner_repo": "egonex-ai/understand-anything",
-      "installs": null,
-      "page_url": "https://skills.sh/egonex-ai/understand-anything/understand-onboard",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "k2f-worksheet",
-      "owner_repo": "suzheng/k2f",
-      "installs": null,
-      "page_url": "https://skills.sh/suzheng/k2f/k2f-worksheet",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "understand-knowledge",
-      "owner_repo": "egonex-ai/understand-anything",
-      "installs": null,
-      "page_url": "https://skills.sh/egonex-ai/understand-anything/understand-knowledge",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "understand",
-      "owner_repo": "egonex-ai/understand-anything",
-      "installs": null,
-      "page_url": "https://skills.sh/egonex-ai/understand-anything/understand",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "seo-geo",
-      "owner_repo": "resciencelab/opc-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/resciencelab/opc-skills/seo-geo",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "obsidian-markdown",
-      "owner_repo": "obsidianmd/obsidian-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/obsidianmd/obsidian-skills/obsidian-markdown",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "threejs-aaa-graphics-builder",
-      "owner_repo": "majidmanzarpour/threejs-game-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/majidmanzarpour/threejs-game-skills/threejs-aaa-graphics-builder",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "threejs-aaa-vfx-builder",
-      "owner_repo": "majidmanzarpour/threejs-game-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/majidmanzarpour/threejs-game-skills/threejs-aaa-vfx-builder",
+      "page_url": "https://skills.sh/anthropics/skills/claude-api",
       "category": "hot"
     },
     {
@@ -612,306 +628,362 @@
     },
     {
       "rank": null,
-      "skill_name": "sound-effects",
-      "owner_repo": "elevenlabs/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/elevenlabs/skills/sound-effects",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "dotnet-webapi",
-      "owner_repo": "dotnet/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/dotnet-webapi",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "resume-tailor",
-      "owner_repo": "paramchoudhary/resumeskills",
-      "installs": null,
-      "page_url": "https://skills.sh/paramchoudhary/resumeskills/resume-tailor",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "tech-resume-optimizer",
-      "owner_repo": "paramchoudhary/resumeskills",
-      "installs": null,
-      "page_url": "https://skills.sh/paramchoudhary/resumeskills/tech-resume-optimizer",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "realtime",
-      "owner_repo": "elevenlabs/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/elevenlabs/skills/realtime",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "gws-docs",
+      "skill_name": "gws-sheets-append",
       "owner_repo": "googleworkspace/cli",
       "installs": null,
-      "page_url": "https://skills.sh/googleworkspace/cli/gws-docs",
+      "page_url": "https://skills.sh/googleworkspace/cli/gws-sheets-append",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "reverse-engineer-anything",
-      "owner_repo": "morluto/rea",
+      "skill_name": "slack-gif-creator",
+      "owner_repo": "anthropics/skills",
       "installs": null,
-      "page_url": "https://skills.sh/morluto/rea/reverse-engineer-anything",
+      "page_url": "https://skills.sh/anthropics/skills/slack-gif-creator",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "speech-engine",
-      "owner_repo": "elevenlabs/skills",
+      "skill_name": "antislop-human",
+      "owner_repo": "miqdadbadjuber/anti-slop",
       "installs": null,
-      "page_url": "https://skills.sh/elevenlabs/skills/speech-engine",
+      "page_url": "https://skills.sh/miqdadbadjuber/anti-slop/antislop-human",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "migration",
-      "owner_repo": "elevenlabs/skills",
+      "skill_name": "stitch::upload-to-stitch",
+      "owner_repo": "google-labs-code/stitch-skills",
       "installs": null,
-      "page_url": "https://skills.sh/elevenlabs/skills/migration",
+      "page_url": "https://skills.sh/google-labs-code/stitch-skills/stitch::upload-to-stitch",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "blackforge",
-      "owner_repo": "blackforge-so/skill",
+      "skill_name": "design-cleanup",
+      "owner_repo": "gjkim42/kanon-repo",
       "installs": null,
-      "page_url": "https://skills.sh/blackforge-so/skill/blackforge",
+      "page_url": "https://skills.sh/gjkim42/kanon-repo/design-cleanup",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "defuddle",
-      "owner_repo": "obsidianmd/obsidian-skills",
+      "skill_name": "stitch::extract-static-html",
+      "owner_repo": "google-labs-code/stitch-skills",
       "installs": null,
-      "page_url": "https://skills.sh/obsidianmd/obsidian-skills/defuddle",
+      "page_url": "https://skills.sh/google-labs-code/stitch-skills/stitch::extract-static-html",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "roblox-luau",
-      "owner_repo": "tabooharmony/roblox-brain",
+      "skill_name": "address-pr-review",
+      "owner_repo": "gjkim42/kanon-repo",
       "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-luau",
+      "page_url": "https://skills.sh/gjkim42/kanon-repo/address-pr-review",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "msbuild-antipatterns",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "stitch::code-to-design",
+      "owner_repo": "google-labs-code/stitch-skills",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/msbuild-antipatterns",
+      "page_url": "https://skills.sh/google-labs-code/stitch-skills/stitch::code-to-design",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "android-tombstone-symbolication",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "explain-pr",
+      "owner_repo": "gjkim42/kanon-repo",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/android-tombstone-symbolication",
+      "page_url": "https://skills.sh/gjkim42/kanon-repo/explain-pr",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "roblox-monetization",
-      "owner_repo": "tabooharmony/roblox-brain",
+      "skill_name": "antislop-pixel",
+      "owner_repo": "miqdadbadjuber/anti-slop",
       "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-monetization",
+      "page_url": "https://skills.sh/miqdadbadjuber/anti-slop/antislop-pixel",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "roblox-networking",
-      "owner_repo": "tabooharmony/roblox-brain",
+      "skill_name": "clerk-orgs",
+      "owner_repo": "clerk/skills",
       "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-networking",
+      "page_url": "https://skills.sh/clerk/skills/clerk-orgs",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "eval-performance",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "content-calendar",
+      "owner_repo": "social-media-skills/skills",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/eval-performance",
+      "page_url": "https://skills.sh/social-media-skills/skills/content-calendar",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "roblox-security",
-      "owner_repo": "tabooharmony/roblox-brain",
+      "skill_name": "golang-testing",
+      "owner_repo": "samber/cc-skills-golang",
       "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-security",
+      "page_url": "https://skills.sh/samber/cc-skills-golang/golang-testing",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "improve-skill-quality",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "golang-security",
+      "owner_repo": "samber/cc-skills-golang",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/improve-skill-quality",
+      "page_url": "https://skills.sh/samber/cc-skills-golang/golang-security",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "homelab-vlan-segmentation",
-      "owner_repo": "affaan-m/ecc",
+      "skill_name": "hook-writer",
+      "owner_repo": "social-media-skills/skills",
       "installs": null,
-      "page_url": "https://skills.sh/affaan-m/ecc/homelab-vlan-segmentation",
+      "page_url": "https://skills.sh/social-media-skills/skills/hook-writer",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "remotion-render",
-      "owner_repo": "skills-shell/superpowers",
+      "skill_name": "devboxes",
+      "owner_repo": "namespacelabs/agent-skills",
       "installs": null,
-      "page_url": "https://skills.sh/skills-shell/superpowers/remotion-render",
+      "page_url": "https://skills.sh/namespacelabs/agent-skills/devboxes",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "build-perf-baseline",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "thumbnail-design",
+      "owner_repo": "social-media-skills/skills",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/build-perf-baseline",
+      "page_url": "https://skills.sh/social-media-skills/skills/thumbnail-design",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "byted-web-search",
-      "owner_repo": "kotot/byted-web-search",
+      "skill_name": "gh-axi",
+      "owner_repo": "kunchenguid/gh-axi",
       "installs": null,
-      "page_url": "https://skills.sh/kotot/byted-web-search/byted-web-search",
+      "page_url": "https://skills.sh/kunchenguid/gh-axi/gh-axi",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "template-comparison",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "receiving-code-review",
+      "owner_repo": "obra/superpowers",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/template-comparison",
+      "page_url": "https://skills.sh/obra/superpowers/receiving-code-review",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "dotnet-breaking-changes",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "pptx-nova",
+      "owner_repo": "hustcer/pptx-nova",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/dotnet-breaking-changes",
+      "page_url": "https://skills.sh/hustcer/pptx-nova/pptx-nova",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "directory-build-organization",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "pdf",
+      "owner_repo": "anthropics/skills",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/directory-build-organization",
+      "page_url": "https://skills.sh/anthropics/skills/pdf",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "roblox-performance",
-      "owner_repo": "tabooharmony/roblox-brain",
+      "skill_name": "ponytail-gain",
+      "owner_repo": "dietrichgebert/ponytail",
       "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-performance",
+      "page_url": "https://skills.sh/dietrichgebert/ponytail/ponytail-gain",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "clr-activation-debugging",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "ponytail-help",
+      "owner_repo": "dietrichgebert/ponytail",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/clr-activation-debugging",
+      "page_url": "https://skills.sh/dietrichgebert/ponytail/ponytail-help",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "app-store-review",
-      "owner_repo": "dpearson2699/swift-ios-skills",
+      "skill_name": "api-and-interface-design",
+      "owner_repo": "addyosmani/agent-skills",
       "installs": null,
-      "page_url": "https://skills.sh/dpearson2699/swift-ios-skills/app-store-review",
+      "page_url": "https://skills.sh/addyosmani/agent-skills/api-and-interface-design",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "infsh-cli",
-      "owner_repo": "skills-shell/superpowers",
+      "skill_name": "web-artifacts-builder",
+      "owner_repo": "anthropics/skills",
       "installs": null,
-      "page_url": "https://skills.sh/skills-shell/superpowers/infsh-cli",
+      "page_url": "https://skills.sh/anthropics/skills/web-artifacts-builder",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "roblox-building",
-      "owner_repo": "tabooharmony/roblox-brain",
+      "skill_name": "security-and-hardening",
+      "owner_repo": "addyosmani/agent-skills",
       "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-building",
+      "page_url": "https://skills.sh/addyosmani/agent-skills/security-and-hardening",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "roblox-data",
-      "owner_repo": "tabooharmony/roblox-brain",
+      "skill_name": "web-search",
+      "owner_repo": "101-skills/superpowers",
       "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-data",
+      "page_url": "https://skills.sh/101-skills/superpowers/web-search",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "roblox-publish-checklist",
-      "owner_repo": "tabooharmony/roblox-brain",
+      "skill_name": "gws-gmail",
+      "owner_repo": "googleworkspace/cli",
       "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-publish-checklist",
+      "page_url": "https://skills.sh/googleworkspace/cli/gws-gmail",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "use-js-interop",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "documentation-and-adrs",
+      "owner_repo": "addyosmani/agent-skills",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/use-js-interop",
+      "page_url": "https://skills.sh/addyosmani/agent-skills/documentation-and-adrs",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "network-bgp-diagnostics",
-      "owner_repo": "affaan-m/ecc",
+      "skill_name": "observability-and-instrumentation",
+      "owner_repo": "addyosmani/agent-skills",
       "installs": null,
-      "page_url": "https://skills.sh/affaan-m/ecc/network-bgp-diagnostics",
+      "page_url": "https://skills.sh/addyosmani/agent-skills/observability-and-instrumentation",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "create-blazor-project",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "source-driven-development",
+      "owner_repo": "addyosmani/agent-skills",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/create-blazor-project",
+      "page_url": "https://skills.sh/addyosmani/agent-skills/source-driven-development",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "roblox-text",
-      "owner_repo": "tabooharmony/roblox-brain",
+      "skill_name": "gws-gmail-reply",
+      "owner_repo": "googleworkspace/cli",
       "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-text",
+      "page_url": "https://skills.sh/googleworkspace/cli/gws-gmail-reply",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "maui-safe-area",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "constraint-driven-development",
+      "owner_repo": "addyosmani/agent-skills",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/maui-safe-area",
+      "page_url": "https://skills.sh/addyosmani/agent-skills/constraint-driven-development",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "gws-gmail-triage",
+      "owner_repo": "googleworkspace/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/googleworkspace/cli/gws-gmail-triage",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "gws-calendar-insert",
+      "owner_repo": "googleworkspace/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/googleworkspace/cli/gws-calendar-insert",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "context-engineering",
+      "owner_repo": "addyosmani/agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/addyosmani/agent-skills/context-engineering",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "gws-gmail-send",
+      "owner_repo": "googleworkspace/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/googleworkspace/cli/gws-gmail-send",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "using-agent-skills",
+      "owner_repo": "addyosmani/agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/addyosmani/agent-skills/using-agent-skills",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "gws-meet",
+      "owner_repo": "googleworkspace/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/googleworkspace/cli/gws-meet",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "motion-design",
+      "owner_repo": "lottiefiles/motion-design-skill",
+      "installs": null,
+      "page_url": "https://skills.sh/lottiefiles/motion-design-skill/motion-design",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "byted-supabase",
+      "owner_repo": "site/skills.volces.com",
+      "installs": null,
+      "page_url": "https://skills.sh/site/skills.volces.com/byted-supabase",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "gws-gmail-watch",
+      "owner_repo": "googleworkspace/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/googleworkspace/cli/gws-gmail-watch",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "gws-keep",
+      "owner_repo": "googleworkspace/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/googleworkspace/cli/gws-keep",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "show-me",
+      "owner_repo": "humanlayer/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/humanlayer/skills/show-me",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "antislop-code",
+      "owner_repo": "miqdadbadjuber/anti-slop",
+      "installs": null,
+      "page_url": "https://skills.sh/miqdadbadjuber/anti-slop/antislop-code",
       "category": "hot"
     },
     {
@@ -924,226 +996,10 @@
     },
     {
       "rank": null,
-      "skill_name": "dotnet-testability",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "gws-chat",
+      "owner_repo": "googleworkspace/cli",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/dotnet-testability",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "agent-tools",
-      "owner_repo": "skills-shell/superpowers",
-      "installs": null,
-      "page_url": "https://skills.sh/skills-shell/superpowers/agent-tools",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "dotnet-maui-doctor",
-      "owner_repo": "dotnet/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/dotnet-maui-doctor",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "roblox-architecture",
-      "owner_repo": "tabooharmony/roblox-brain",
-      "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-architecture",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "migrate-xunit-to-mstest",
-      "owner_repo": "dotnet/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/migrate-xunit-to-mstest",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "build-perf-diagnostics",
-      "owner_repo": "dotnet/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/build-perf-diagnostics",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "create-skill",
-      "owner_repo": "dotnet/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/create-skill",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "roblox-input",
-      "owner_repo": "tabooharmony/roblox-brain",
-      "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-input",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "security-best-practices",
-      "owner_repo": "openai/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/openai/skills/security-best-practices",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "winforms-expert",
-      "owner_repo": "dotnet/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/winforms-expert",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "binlog-generation",
-      "owner_repo": "dotnet/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/binlog-generation",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "dotnet-aot-compat",
-      "owner_repo": "dotnet/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/dotnet-aot-compat",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "create-auth",
-      "owner_repo": "better-auth/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/better-auth/skills/create-auth",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "support-prerendering",
-      "owner_repo": "dotnet/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/support-prerendering",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "roblox-audio",
-      "owner_repo": "tabooharmony/roblox-brain",
-      "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-audio",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "target-authoring",
-      "owner_repo": "dotnet/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/target-authoring",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "migrate-mstest-v1v2-to-v3",
-      "owner_repo": "dotnet/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/migrate-mstest-v1v2-to-v3",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "netmiko-ssh-automation",
-      "owner_repo": "affaan-m/ecc",
-      "installs": null,
-      "page_url": "https://skills.sh/affaan-m/ecc/netmiko-ssh-automation",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "setup-local-sdk",
-      "owner_repo": "dotnet/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/setup-local-sdk",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "configure-auth",
-      "owner_repo": "dotnet/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/configure-auth",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "text-to-blender",
-      "owner_repo": "roble3/cc-blender-skill",
-      "installs": null,
-      "page_url": "https://skills.sh/roble3/cc-blender-skill/text-to-blender",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "thread-abort-migration",
-      "owner_repo": "dotnet/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/thread-abort-migration",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "web-search",
-      "owner_repo": "skills-shell/superpowers",
-      "installs": null,
-      "page_url": "https://skills.sh/skills-shell/superpowers/web-search",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "property-patterns",
-      "owner_repo": "dotnet/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/property-patterns",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "golang-patterns",
-      "owner_repo": "affaan-m/ecc",
-      "installs": null,
-      "page_url": "https://skills.sh/affaan-m/ecc/golang-patterns",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "csharp-expert",
-      "owner_repo": "dotnet/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/csharp-expert",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "roblox-analytics",
-      "owner_repo": "tabooharmony/roblox-brain",
-      "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-analytics",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "create-skill-test",
-      "owner_repo": "dotnet/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/create-skill-test",
+      "page_url": "https://skills.sh/googleworkspace/cli/gws-chat",
       "category": "hot"
     },
     {
@@ -1156,330 +1012,426 @@
     },
     {
       "rank": null,
-      "skill_name": "migrate-dotnet8-to-dotnet9",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "recipe-create-presentation",
+      "owner_repo": "googleworkspace/cli",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/migrate-dotnet8-to-dotnet9",
+      "page_url": "https://skills.sh/googleworkspace/cli/recipe-create-presentation",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "roblox-ui",
-      "owner_repo": "tabooharmony/roblox-brain",
+      "skill_name": "stitch::manage-design-system",
+      "owner_repo": "google-labs-code/stitch-skills",
       "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-ui",
+      "page_url": "https://skills.sh/google-labs-code/stitch-skills/stitch::manage-design-system",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "python-executor",
-      "owner_repo": "skills-shell/superpowers",
+      "skill_name": "recipe-schedule-recurring-event",
+      "owner_repo": "googleworkspace/cli",
       "installs": null,
-      "page_url": "https://skills.sh/skills-shell/superpowers/python-executor",
+      "page_url": "https://skills.sh/googleworkspace/cli/recipe-schedule-recurring-event",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "convert-to-cpm",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "blender-export-pipelines",
+      "owner_repo": "el4cteo/blender-skills",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/convert-to-cpm",
+      "page_url": "https://skills.sh/el4cteo/blender-skills/blender-export-pipelines",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "roblox-physics",
-      "owner_repo": "tabooharmony/roblox-brain",
+      "skill_name": "stitch::react-components",
+      "owner_repo": "google-labs-code/stitch-skills",
       "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-physics",
+      "page_url": "https://skills.sh/google-labs-code/stitch-skills/stitch::react-components",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "maui-collectionview",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "short-drama-storyboard",
+      "owner_repo": "zenstory-ai/drama-skills",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/maui-collectionview",
+      "page_url": "https://skills.sh/zenstory-ai/drama-skills/short-drama-storyboard",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "troubleshoot-binlog-mcp",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "react-vite-dashboard",
+      "owner_repo": "google-labs-code/stitch-skills",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/troubleshoot-binlog-mcp",
+      "page_url": "https://skills.sh/google-labs-code/stitch-skills/react-vite-dashboard",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "roblox-debugging",
-      "owner_repo": "tabooharmony/roblox-brain",
+      "skill_name": "openmotion",
+      "owner_repo": "nexu-io/openmotion",
       "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-debugging",
+      "page_url": "https://skills.sh/nexu-io/openmotion/openmotion",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "mle-workflow",
-      "owner_repo": "affaan-m/ecc",
+      "skill_name": "graphify",
+      "owner_repo": "graphify-labs/graphify",
       "installs": null,
-      "page_url": "https://skills.sh/affaan-m/ecc/mle-workflow",
+      "page_url": "https://skills.sh/graphify-labs/graphify/graphify",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "maui-app-lifecycle",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "site-md",
+      "owner_repo": "google-labs-code/stitch-skills",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/maui-app-lifecycle",
+      "page_url": "https://skills.sh/google-labs-code/stitch-skills/site-md",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "including-generated-files",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "vue-options-api-best-practices",
+      "owner_repo": "vuejs-ai/skills",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/including-generated-files",
+      "page_url": "https://skills.sh/vuejs-ai/skills/vue-options-api-best-practices",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "h3-prompt-writing",
-      "owner_repo": "minimax-ai/minimax-h3",
+      "skill_name": "vue-jsx-best-practices",
+      "owner_repo": "vuejs-ai/skills",
       "installs": null,
-      "page_url": "https://skills.sh/minimax-ai/minimax-h3/h3-prompt-writing",
+      "page_url": "https://skills.sh/vuejs-ai/skills/vue-jsx-best-practices",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "accessibility-audit",
-      "owner_repo": "squirrelscan/skills",
+      "skill_name": "open-code-review-delegate",
+      "owner_repo": "alibaba/open-code-review",
       "installs": null,
-      "page_url": "https://skills.sh/squirrelscan/skills/accessibility-audit",
+      "page_url": "https://skills.sh/alibaba/open-code-review/open-code-review-delegate",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "migrate-dotnet9-to-dotnet10",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "vue-router-best-practices",
+      "owner_repo": "vuejs-ai/skills",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/migrate-dotnet9-to-dotnet10",
+      "page_url": "https://skills.sh/vuejs-ai/skills/vue-router-best-practices",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "roblox-npc-ai",
-      "owner_repo": "tabooharmony/roblox-brain",
+      "skill_name": "no-ai-slop",
+      "owner_repo": "petergyang/no-ai-slop",
       "installs": null,
-      "page_url": "https://skills.sh/tabooharmony/roblox-brain/roblox-npc-ai",
+      "page_url": "https://skills.sh/petergyang/no-ai-slop/no-ai-slop",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "system-text-json-net11",
-      "owner_repo": "dotnet/skills",
+      "skill_name": "pr-risk-assessment",
+      "owner_repo": "atl-paas/net",
       "installs": null,
-      "page_url": "https://skills.sh/dotnet/skills/system-text-json-net11",
+      "page_url": "https://skills.sh/atl-paas/net/pr-risk-assessment",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "ui-animation",
-      "owner_repo": "mblode/agent-skills",
+      "skill_name": "ios-design",
+      "owner_repo": "site/uizze.sh",
       "installs": null,
-      "page_url": "https://skills.sh/mblode/agent-skills/ui-animation",
+      "page_url": "https://skills.sh/site/uizze.sh/ios-design",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "macos-patterns",
-      "owner_repo": "fayazara/macos-app-skills",
+      "skill_name": "mole",
+      "owner_repo": "tw93/mole",
       "installs": null,
-      "page_url": "https://skills.sh/fayazara/macos-app-skills/macos-patterns",
+      "page_url": "https://skills.sh/tw93/mole/mole",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "weekly-digests",
-      "owner_repo": "thedotmack/claude-mem",
+      "skill_name": "modernize",
+      "owner_repo": "t3dotgg/tstack",
       "installs": null,
-      "page_url": "https://skills.sh/thedotmack/claude-mem/weekly-digests",
+      "page_url": "https://skills.sh/t3dotgg/tstack/modernize",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "macos-build",
-      "owner_repo": "fayazara/macos-app-skills",
+      "skill_name": "web-typography",
+      "owner_repo": "wondelai/skills",
       "installs": null,
-      "page_url": "https://skills.sh/fayazara/macos-app-skills/macos-build",
+      "page_url": "https://skills.sh/wondelai/skills/web-typography",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "claude-delegate",
-      "owner_repo": "amelnagdy/delegate-skills",
+      "skill_name": "setup-pre-commit",
+      "owner_repo": "vinvcn/mattpocock-skills-zh-cn",
       "installs": null,
-      "page_url": "https://skills.sh/amelnagdy/delegate-skills/claude-delegate",
+      "page_url": "https://skills.sh/vinvcn/mattpocock-skills-zh-cn/setup-pre-commit",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "babysit",
-      "owner_repo": "thedotmack/claude-mem",
+      "skill_name": "clean-architecture",
+      "owner_repo": "wondelai/skills",
       "installs": null,
-      "page_url": "https://skills.sh/thedotmack/claude-mem/babysit",
+      "page_url": "https://skills.sh/wondelai/skills/clean-architecture",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "opencode-delegate",
-      "owner_repo": "amelnagdy/delegate-skills",
+      "skill_name": "grill-me",
+      "owner_repo": "vinvcn/mattpocock-skills-zh-cn",
       "installs": null,
-      "page_url": "https://skills.sh/amelnagdy/delegate-skills/opencode-delegate",
+      "page_url": "https://skills.sh/vinvcn/mattpocock-skills-zh-cn/grill-me",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "macos-auto-update",
-      "owner_repo": "fayazara/macos-app-skills",
+      "skill_name": "clerk-webhooks",
+      "owner_repo": "clerk/skills",
       "installs": null,
-      "page_url": "https://skills.sh/fayazara/macos-app-skills/macos-auto-update",
+      "page_url": "https://skills.sh/clerk/skills/clerk-webhooks",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "ai-3d-generation",
-      "owner_repo": "qu-skills/superpowers",
+      "skill_name": "video-ideation",
+      "owner_repo": "tubelabhq/youtube-research-skills",
       "installs": null,
-      "page_url": "https://skills.sh/qu-skills/superpowers/ai-3d-generation",
+      "page_url": "https://skills.sh/tubelabhq/youtube-research-skills/video-ideation",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "p-video",
-      "owner_repo": "qu-skills/superpowers",
+      "skill_name": "astryx",
+      "owner_repo": "meta/astryx",
       "installs": null,
-      "page_url": "https://skills.sh/qu-skills/superpowers/p-video",
+      "page_url": "https://skills.sh/meta/astryx/astryx",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "build-and-release",
-      "owner_repo": "thedotmack/claude-mem",
+      "skill_name": "competitor-analysis",
+      "owner_repo": "social-media-skills/skills",
       "installs": null,
-      "page_url": "https://skills.sh/thedotmack/claude-mem/build-and-release",
+      "page_url": "https://skills.sh/social-media-skills/skills/competitor-analysis",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "fast-anything",
-      "owner_repo": "el4cteo/fast-anything",
+      "skill_name": "niche-watchlist",
+      "owner_repo": "tubelabhq/youtube-research-skills",
       "installs": null,
-      "page_url": "https://skills.sh/el4cteo/fast-anything/fast-anything",
+      "page_url": "https://skills.sh/tubelabhq/youtube-research-skills/niche-watchlist",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "interior-design-expert",
-      "owner_repo": "curiositech/some_claude_skills",
+      "skill_name": "sponsor-prospecting",
+      "owner_repo": "tubelabhq/youtube-research-skills",
       "installs": null,
-      "page_url": "https://skills.sh/curiositech/some_claude_skills/interior-design-expert",
+      "page_url": "https://skills.sh/tubelabhq/youtube-research-skills/sponsor-prospecting",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "agy-delegate",
-      "owner_repo": "amelnagdy/delegate-skills",
+      "skill_name": "harness-engineering",
+      "owner_repo": "github/awesome-copilot",
       "installs": null,
-      "page_url": "https://skills.sh/amelnagdy/delegate-skills/agy-delegate",
+      "page_url": "https://skills.sh/github/awesome-copilot/harness-engineering",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "limrun-expo-development",
-      "owner_repo": "limrun-inc/skills",
+      "skill_name": "request-review",
+      "owner_repo": "sentimony/skills",
       "installs": null,
-      "page_url": "https://skills.sh/limrun-inc/skills/limrun-expo-development",
+      "page_url": "https://skills.sh/sentimony/skills/request-review",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "learn-codebase",
-      "owner_repo": "thedotmack/claude-mem",
+      "skill_name": "netease-music-assistant",
+      "owner_repo": "netease/skills",
       "installs": null,
-      "page_url": "https://skills.sh/thedotmack/claude-mem/learn-codebase",
+      "page_url": "https://skills.sh/netease/skills/netease-music-assistant",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "reference-analysis-validator",
-      "owner_repo": "roble3/cc-blender-skill",
+      "skill_name": "e2e-testing-patterns",
+      "owner_repo": "wshobson/agents",
       "installs": null,
-      "page_url": "https://skills.sh/roble3/cc-blender-skill/reference-analysis-validator",
+      "page_url": "https://skills.sh/wshobson/agents/e2e-testing-patterns",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "gpt-image",
-      "owner_repo": "qu-skills/superpowers",
+      "skill_name": "ui-journey-review",
+      "owner_repo": "offloophq/ui-journey-review",
       "installs": null,
-      "page_url": "https://skills.sh/qu-skills/superpowers/gpt-image",
+      "page_url": "https://skills.sh/offloophq/ui-journey-review/ui-journey-review",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "limrun-macos",
-      "owner_repo": "limrun-inc/skills",
+      "skill_name": "script-breakdown",
+      "owner_repo": "tubelabhq/youtube-research-skills",
       "installs": null,
-      "page_url": "https://skills.sh/limrun-inc/skills/limrun-macos",
+      "page_url": "https://skills.sh/tubelabhq/youtube-research-skills/script-breakdown",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "how-it-works",
-      "owner_repo": "thedotmack/claude-mem",
+      "skill_name": "assuredworkloads-violation-remediation",
+      "owner_repo": "google/skills",
       "installs": null,
-      "page_url": "https://skills.sh/thedotmack/claude-mem/how-it-works",
+      "page_url": "https://skills.sh/google/skills/assuredworkloads-violation-remediation",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "genjutsu",
-      "owner_repo": "site/genjutsu.athevon.dev",
+      "skill_name": "roast-channel",
+      "owner_repo": "tubelabhq/youtube-research-skills",
       "installs": null,
-      "page_url": "https://skills.sh/site/genjutsu.athevon.dev/genjutsu",
+      "page_url": "https://skills.sh/tubelabhq/youtube-research-skills/roast-channel",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "video-to-skill",
-      "owner_repo": "lum1104/video-to-skill",
+      "skill_name": "academic-pipeline",
+      "owner_repo": "imbad0202/academic-research-skills",
       "installs": null,
-      "page_url": "https://skills.sh/lum1104/video-to-skill/video-to-skill",
+      "page_url": "https://skills.sh/imbad0202/academic-research-skills/academic-pipeline",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "closed-surface-uv-coverage",
-      "owner_repo": "roble3/cc-blender-skill",
+      "skill_name": "sr-screener",
+      "owner_repo": "imbad0202/academic-research-skills",
       "installs": null,
-      "page_url": "https://skills.sh/roble3/cc-blender-skill/closed-surface-uv-coverage",
+      "page_url": "https://skills.sh/imbad0202/academic-research-skills/sr-screener",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "screenpipe",
-      "owner_repo": "thedotmack/claude-mem",
+      "skill_name": "comment-mining",
+      "owner_repo": "tubelabhq/youtube-research-skills",
       "installs": null,
-      "page_url": "https://skills.sh/thedotmack/claude-mem/screenpipe",
+      "page_url": "https://skills.sh/tubelabhq/youtube-research-skills/comment-mining",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "atlas-uv-fitting",
-      "owner_repo": "roble3/cc-blender-skill",
+      "skill_name": "niche-bending",
+      "owner_repo": "tubelabhq/youtube-research-skills",
       "installs": null,
-      "page_url": "https://skills.sh/roble3/cc-blender-skill/atlas-uv-fitting",
+      "page_url": "https://skills.sh/tubelabhq/youtube-research-skills/niche-bending",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "netease-music-cli",
+      "owner_repo": "netease/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/netease/skills/netease-music-cli",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "understand",
+      "owner_repo": "knowifylab/understand-anything",
+      "installs": null,
+      "page_url": "https://skills.sh/knowifylab/understand-anything/understand",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "audit-channel-risk",
+      "owner_repo": "tubelabhq/youtube-research-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/tubelabhq/youtube-research-skills/audit-channel-risk",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "trend-discovery",
+      "owner_repo": "scrapecreators/social-media-research-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/scrapecreators/social-media-research-skills/trend-discovery",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "reverse-engineer-niche",
+      "owner_repo": "tubelabhq/youtube-research-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/tubelabhq/youtube-research-skills/reverse-engineer-niche",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "ncm-cli-setup",
+      "owner_repo": "netease/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/netease/skills/ncm-cli-setup",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "cloud-monitoring-metric-anomaly",
+      "owner_repo": "google/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/google/skills/cloud-monitoring-metric-anomaly",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "title-formulas",
+      "owner_repo": "tubelabhq/youtube-research-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/tubelabhq/youtube-research-skills/title-formulas",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "tubelab-mcp",
+      "owner_repo": "tubelabhq/youtube-research-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/tubelabhq/youtube-research-skills/tubelab-mcp",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "niche-validator",
+      "owner_repo": "tubelabhq/youtube-research-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/tubelabhq/youtube-research-skills/niche-validator",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "color-grading-finishing",
+      "owner_repo": "calesthio/generative-media-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/calesthio/generative-media-skills/color-grading-finishing",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "graph-flow-gnn",
+      "owner_repo": "google/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/google/skills/graph-flow-gnn",
       "category": "hot"
     }
   ]
