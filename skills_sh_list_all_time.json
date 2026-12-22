@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-21T14:09:49Z",
-  "count": 177,
+  "timestamp": "2026-12-22T13:27:01Z",
+  "count": 178,
   "rows": [
     {
       "rank": null,
@@ -140,14 +140,6 @@
     },
     {
       "rank": null,
-      "skill_name": "domain-modeling",
-      "owner_repo": "mattpocock/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/mattpocock/skills/domain-modeling",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
       "skill_name": "remotion-best-practices",
       "owner_repo": "remotion-dev/skills",
       "installs": null,
@@ -156,10 +148,10 @@
     },
     {
       "rank": null,
-      "skill_name": "codebase-design",
+      "skill_name": "domain-modeling",
       "owner_repo": "mattpocock/skills",
       "installs": null,
-      "page_url": "https://skills.sh/mattpocock/skills/codebase-design",
+      "page_url": "https://skills.sh/mattpocock/skills/domain-modeling",
       "category": "all_time"
     },
     {
@@ -172,18 +164,18 @@
     },
     {
       "rank": null,
-      "skill_name": "vercel-react-best-practices",
-      "owner_repo": "vercel-labs/agent-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
       "skill_name": "web-design-guidelines",
       "owner_repo": "vercel-labs/agent-skills",
       "installs": null,
       "page_url": "https://skills.sh/vercel-labs/agent-skills/web-design-guidelines",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "vercel-react-best-practices",
+      "owner_repo": "vercel-labs/agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices",
       "category": "all_time"
     },
     {
@@ -228,10 +220,10 @@
     },
     {
       "rank": null,
-      "skill_name": "lark-minutes",
-      "owner_repo": "site/open.feishu.cn",
+      "skill_name": "ai-video-generation",
+      "owner_repo": "beltsh/superpowers",
       "installs": null,
-      "page_url": "https://skills.sh/site/open.feishu.cn/lark-minutes",
+      "page_url": "https://skills.sh/beltsh/superpowers/ai-video-generation",
       "category": "all_time"
     },
     {
@@ -244,34 +236,10 @@
     },
     {
       "rank": null,
-      "skill_name": "lark-vc",
+      "skill_name": "lark-minutes",
       "owner_repo": "site/open.feishu.cn",
       "installs": null,
-      "page_url": "https://skills.sh/site/open.feishu.cn/lark-vc",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
-      "skill_name": "twitter-automation",
-      "owner_repo": "qu-skills/superpowers",
-      "installs": null,
-      "page_url": "https://skills.sh/qu-skills/superpowers/twitter-automation",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
-      "skill_name": "ai-video-generation",
-      "owner_repo": "qu-skills/superpowers",
-      "installs": null,
-      "page_url": "https://skills.sh/qu-skills/superpowers/ai-video-generation",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
-      "skill_name": "ai-image-generation",
-      "owner_repo": "qu-skills/superpowers",
-      "installs": null,
-      "page_url": "https://skills.sh/qu-skills/superpowers/ai-image-generation",
+      "page_url": "https://skills.sh/site/open.feishu.cn/lark-minutes",
       "category": "all_time"
     },
     {
@@ -284,18 +252,10 @@
     },
     {
       "rank": null,
-      "skill_name": "ai-video-generation",
-      "owner_repo": "beltsh/superpowers",
+      "skill_name": "lark-vc",
+      "owner_repo": "site/open.feishu.cn",
       "installs": null,
-      "page_url": "https://skills.sh/beltsh/superpowers/ai-video-generation",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
-      "skill_name": "ai-image-generation",
-      "owner_repo": "skills-shell/superpowers",
-      "installs": null,
-      "page_url": "https://skills.sh/skills-shell/superpowers/ai-image-generation",
+      "page_url": "https://skills.sh/site/open.feishu.cn/lark-vc",
       "category": "all_time"
     },
     {
@@ -308,10 +268,42 @@
     },
     {
       "rank": null,
+      "skill_name": "ai-image-generation",
+      "owner_repo": "skills-shell/superpowers",
+      "installs": null,
+      "page_url": "https://skills.sh/skills-shell/superpowers/ai-image-generation",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "ai-video-generation",
+      "owner_repo": "skills-shell/superpowers",
+      "installs": null,
+      "page_url": "https://skills.sh/skills-shell/superpowers/ai-video-generation",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
       "skill_name": "microsoft-foundry",
       "owner_repo": "microsoft/azure-skills",
       "installs": null,
       "page_url": "https://skills.sh/microsoft/azure-skills/microsoft-foundry",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "twitter-automation",
+      "owner_repo": "skills-shell/superpowers",
+      "installs": null,
+      "page_url": "https://skills.sh/skills-shell/superpowers/twitter-automation",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "ai-avatar-video",
+      "owner_repo": "skills-shell/superpowers",
+      "installs": null,
+      "page_url": "https://skills.sh/skills-shell/superpowers/ai-avatar-video",
       "category": "all_time"
     },
     {
@@ -332,14 +324,6 @@
     },
     {
       "rank": null,
-      "skill_name": "research",
-      "owner_repo": "mattpocock/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/mattpocock/skills/research",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
       "skill_name": "azure-diagnostics",
       "owner_repo": "microsoft/azure-skills",
       "installs": null,
@@ -356,10 +340,10 @@
     },
     {
       "rank": null,
-      "skill_name": "hyperframes-core",
-      "owner_repo": "heygen-com/hyperframes",
+      "skill_name": "research",
+      "owner_repo": "mattpocock/skills",
       "installs": null,
-      "page_url": "https://skills.sh/heygen-com/hyperframes/hyperframes-core",
+      "page_url": "https://skills.sh/mattpocock/skills/research",
       "category": "all_time"
     },
     {
@@ -368,6 +352,14 @@
       "owner_repo": "microsoft/azure-skills",
       "installs": null,
       "page_url": "https://skills.sh/microsoft/azure-skills/azure-ai",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "hyperframes-core",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/hyperframes-core",
       "category": "all_time"
     },
     {
@@ -524,18 +516,18 @@
     },
     {
       "rank": null,
-      "skill_name": "caveman",
-      "owner_repo": "juliusbrussee/caveman",
-      "installs": null,
-      "page_url": "https://skills.sh/juliusbrussee/caveman/caveman",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
       "skill_name": "writing-for-agents",
       "owner_repo": "mattpocock/skills",
       "installs": null,
       "page_url": "https://skills.sh/mattpocock/skills/writing-for-agents",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "caveman",
+      "owner_repo": "juliusbrussee/caveman",
+      "installs": null,
+      "page_url": "https://skills.sh/juliusbrussee/caveman/caveman",
       "category": "all_time"
     },
     {
@@ -556,6 +548,14 @@
     },
     {
       "rank": null,
+      "skill_name": "azure-reliability",
+      "owner_repo": "microsoft/azure-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/microsoft/azure-skills/azure-reliability",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
       "skill_name": "hyperframes-audio",
       "owner_repo": "heygen-com/hyperframes",
       "installs": null,
@@ -568,14 +568,6 @@
       "owner_repo": "heygen-com/hyperframes",
       "installs": null,
       "page_url": "https://skills.sh/heygen-com/hyperframes/general-video",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
-      "skill_name": "azure-reliability",
-      "owner_repo": "microsoft/azure-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/microsoft/azure-skills/azure-reliability",
       "category": "all_time"
     },
     {
@@ -612,50 +604,10 @@
     },
     {
       "rank": null,
-      "skill_name": "remotion-create",
-      "owner_repo": "remotion-dev/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/remotion-dev/skills/remotion-create",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
-      "skill_name": "remotion-captions",
-      "owner_repo": "remotion-dev/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/remotion-dev/skills/remotion-captions",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
       "skill_name": "writing-beats",
       "owner_repo": "mattpocock/skills",
       "installs": null,
       "page_url": "https://skills.sh/mattpocock/skills/writing-beats",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
-      "skill_name": "writing-shape",
-      "owner_repo": "mattpocock/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/mattpocock/skills/writing-shape",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
-      "skill_name": "remotion-markup",
-      "owner_repo": "remotion-dev/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/remotion-dev/skills/remotion-markup",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
-      "skill_name": "writing-fragments",
-      "owner_repo": "mattpocock/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/mattpocock/skills/writing-fragments",
       "category": "all_time"
     },
     {
@@ -668,18 +620,34 @@
     },
     {
       "rank": null,
-      "skill_name": "figma",
-      "owner_repo": "heygen-com/hyperframes",
+      "skill_name": "setup-pre-commit",
+      "owner_repo": "mattpocock/skills",
       "installs": null,
-      "page_url": "https://skills.sh/heygen-com/hyperframes/figma",
+      "page_url": "https://skills.sh/mattpocock/skills/setup-pre-commit",
       "category": "all_time"
     },
     {
       "rank": null,
-      "skill_name": "remotion-maps",
+      "skill_name": "migrate-to-shoehorn",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/migrate-to-shoehorn",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "remotion-docs",
       "owner_repo": "remotion-dev/skills",
       "installs": null,
-      "page_url": "https://skills.sh/remotion-dev/skills/remotion-maps",
+      "page_url": "https://skills.sh/remotion-dev/skills/remotion-docs",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "figma",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/figma",
       "category": "all_time"
     },
     {
@@ -732,18 +700,18 @@
     },
     {
       "rank": null,
-      "skill_name": "supabase-postgres-best-practices",
-      "owner_repo": "supabase/agent-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/supabase/agent-skills/supabase-postgres-best-practices",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
       "skill_name": "ui-ux-pro-max",
       "owner_repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "installs": null,
       "page_url": "https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "supabase-postgres-best-practices",
+      "owner_repo": "supabase/agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/supabase/agent-skills/supabase-postgres-best-practices",
       "category": "all_time"
     },
     {
@@ -764,14 +732,6 @@
     },
     {
       "rank": null,
-      "skill_name": "faceless-explainer",
-      "owner_repo": "heygen-com/hyperframes",
-      "installs": null,
-      "page_url": "https://skills.sh/heygen-com/hyperframes/faceless-explainer",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
       "skill_name": "lark-base",
       "owner_repo": "larksuite/cli",
       "installs": null,
@@ -780,26 +740,18 @@
     },
     {
       "rank": null,
-      "skill_name": "vercel-composition-patterns",
-      "owner_repo": "vercel-labs/agent-skills",
+      "skill_name": "lark-shared",
+      "owner_repo": "larksuite/cli",
       "installs": null,
-      "page_url": "https://skills.sh/vercel-labs/agent-skills/vercel-composition-patterns",
+      "page_url": "https://skills.sh/larksuite/cli/lark-shared",
       "category": "all_time"
     },
     {
       "rank": null,
-      "skill_name": "lark-sheets",
-      "owner_repo": "larksuite/cli",
+      "skill_name": "faceless-explainer",
+      "owner_repo": "heygen-com/hyperframes",
       "installs": null,
-      "page_url": "https://skills.sh/larksuite/cli/lark-sheets",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
-      "skill_name": "lark-wiki",
-      "owner_repo": "larksuite/cli",
-      "installs": null,
-      "page_url": "https://skills.sh/larksuite/cli/lark-wiki",
+      "page_url": "https://skills.sh/heygen-com/hyperframes/faceless-explainer",
       "category": "all_time"
     },
     {
@@ -820,18 +772,26 @@
     },
     {
       "rank": null,
-      "skill_name": "lark-whiteboard",
+      "skill_name": "lark-drive",
       "owner_repo": "larksuite/cli",
       "installs": null,
-      "page_url": "https://skills.sh/larksuite/cli/lark-whiteboard",
+      "page_url": "https://skills.sh/larksuite/cli/lark-drive",
       "category": "all_time"
     },
     {
       "rank": null,
-      "skill_name": "lark-task",
+      "skill_name": "vercel-composition-patterns",
+      "owner_repo": "vercel-labs/agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/vercel-labs/agent-skills/vercel-composition-patterns",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "lark-im",
       "owner_repo": "larksuite/cli",
       "installs": null,
-      "page_url": "https://skills.sh/larksuite/cli/lark-task",
+      "page_url": "https://skills.sh/larksuite/cli/lark-im",
       "category": "all_time"
     },
     {
@@ -844,10 +804,18 @@
     },
     {
       "rank": null,
-      "skill_name": "lark-calendar",
+      "skill_name": "lark-mail",
       "owner_repo": "larksuite/cli",
       "installs": null,
-      "page_url": "https://skills.sh/larksuite/cli/lark-calendar",
+      "page_url": "https://skills.sh/larksuite/cli/lark-mail",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "reverse-any-video",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/reverse-any-video",
       "category": "all_time"
     },
     {
@@ -864,14 +832,6 @@
       "owner_repo": "pbakaus/impeccable",
       "installs": null,
       "page_url": "https://skills.sh/pbakaus/impeccable/impeccable",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
-      "skill_name": "reverse-any-video",
-      "owner_repo": "heygen-com/hyperframes",
-      "installs": null,
-      "page_url": "https://skills.sh/heygen-com/hyperframes/reverse-any-video",
       "category": "all_time"
     },
     {
@@ -940,18 +900,18 @@
     },
     {
       "rank": null,
-      "skill_name": "lark-minutes",
-      "owner_repo": "larksuite/cli",
-      "installs": null,
-      "page_url": "https://skills.sh/larksuite/cli/lark-minutes",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
       "skill_name": "implement-spec",
       "owner_repo": "mattpocock/skills",
       "installs": null,
       "page_url": "https://skills.sh/mattpocock/skills/implement-spec",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "lark-minutes",
+      "owner_repo": "larksuite/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/larksuite/cli/lark-minutes",
       "category": "all_time"
     },
     {
@@ -1012,18 +972,18 @@
     },
     {
       "rank": null,
-      "skill_name": "skill-creator",
-      "owner_repo": "anthropics/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/anthropics/skills/skill-creator",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
       "skill_name": "prisma-compute",
       "owner_repo": "prisma/skills",
       "installs": null,
       "page_url": "https://skills.sh/prisma/skills/prisma-compute",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "skill-creator",
+      "owner_repo": "anthropics/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/anthropics/skills/skill-creator",
       "category": "all_time"
     },
     {
@@ -1052,6 +1012,14 @@
     },
     {
       "rank": null,
+      "skill_name": "uizze-ui",
+      "owner_repo": "uizze/uizze",
+      "installs": null,
+      "page_url": "https://skills.sh/uizze/uizze/uizze-ui",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
       "skill_name": "lark-attendance",
       "owner_repo": "larksuite/cli",
       "installs": null,
@@ -1076,18 +1044,26 @@
     },
     {
       "rank": null,
-      "skill_name": "redesign-existing-projects",
-      "owner_repo": "leonxlnx/taste-skill",
+      "skill_name": "gpt-image-edit",
+      "owner_repo": "prime-skills/runcomfy-agent-skills",
       "installs": null,
-      "page_url": "https://skills.sh/leonxlnx/taste-skill/redesign-existing-projects",
+      "page_url": "https://skills.sh/prime-skills/runcomfy-agent-skills/gpt-image-edit",
       "category": "all_time"
     },
     {
       "rank": null,
-      "skill_name": "wan-2-7",
+      "skill_name": "seedance-v2",
       "owner_repo": "prime-skills/runcomfy-agent-skills",
       "installs": null,
-      "page_url": "https://skills.sh/prime-skills/runcomfy-agent-skills/wan-2-7",
+      "page_url": "https://skills.sh/prime-skills/runcomfy-agent-skills/seedance-v2",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "redesign-existing-projects",
+      "owner_repo": "leonxlnx/taste-skill",
+      "installs": null,
+      "page_url": "https://skills.sh/leonxlnx/taste-skill/redesign-existing-projects",
       "category": "all_time"
     },
     {
@@ -1100,10 +1076,18 @@
     },
     {
       "rank": null,
-      "skill_name": "uizze-ui",
-      "owner_repo": "uizze/uizze",
+      "skill_name": "happyhorse-1-0",
+      "owner_repo": "prime-skills/runcomfy-agent-skills",
       "installs": null,
-      "page_url": "https://skills.sh/uizze/uizze/uizze-ui",
+      "page_url": "https://skills.sh/prime-skills/runcomfy-agent-skills/happyhorse-1-0",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "flux-2-klein",
+      "owner_repo": "prime-skills/runcomfy-agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/prime-skills/runcomfy-agent-skills/flux-2-klein",
       "category": "all_time"
     },
     {
@@ -1124,18 +1108,18 @@
     },
     {
       "rank": null,
-      "skill_name": "pr-to-video",
-      "owner_repo": "heygen-com/hyperframes",
-      "installs": null,
-      "page_url": "https://skills.sh/heygen-com/hyperframes/pr-to-video",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
       "skill_name": "lark-okr",
       "owner_repo": "larksuite/cli",
       "installs": null,
       "page_url": "https://skills.sh/larksuite/cli/lark-okr",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "pr-to-video",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/pr-to-video",
       "category": "all_time"
     },
     {
@@ -1180,18 +1164,18 @@
     },
     {
       "rank": null,
-      "skill_name": "music-to-video",
-      "owner_repo": "heygen-com/hyperframes",
-      "installs": null,
-      "page_url": "https://skills.sh/heygen-com/hyperframes/music-to-video",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
       "skill_name": "caveman-stats",
       "owner_repo": "juliusbrussee/caveman",
       "installs": null,
       "page_url": "https://skills.sh/juliusbrussee/caveman/caveman-stats",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "music-to-video",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/music-to-video",
       "category": "all_time"
     },
     {
@@ -1204,14 +1188,6 @@
     },
     {
       "rank": null,
-      "skill_name": "website-builder",
-      "owner_repo": "flowkit-labs/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/flowkit-labs/skills/website-builder",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
       "skill_name": "lark-meeting",
       "owner_repo": "site/open.feishu.cn",
       "installs": null,
@@ -1220,18 +1196,26 @@
     },
     {
       "rank": null,
-      "skill_name": "talking-head-recut",
-      "owner_repo": "heygen-com/hyperframes",
-      "installs": null,
-      "page_url": "https://skills.sh/heygen-com/hyperframes/talking-head-recut",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
       "skill_name": "discover-azure-skills",
       "owner_repo": "microsoft/azure-skills",
       "installs": null,
       "page_url": "https://skills.sh/microsoft/azure-skills/discover-azure-skills",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "website-builder",
+      "owner_repo": "flowkit-labs/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/flowkit-labs/skills/website-builder",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "talking-head-recut",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/talking-head-recut",
       "category": "all_time"
     },
     {
@@ -1268,26 +1252,26 @@
     },
     {
       "rank": null,
-      "skill_name": "video-extend",
+      "skill_name": "image-outpainting",
       "owner_repo": "prime-skills/runcomfy-agent-skills",
       "installs": null,
-      "page_url": "https://skills.sh/prime-skills/runcomfy-agent-skills/video-extend",
+      "page_url": "https://skills.sh/prime-skills/runcomfy-agent-skills/image-outpainting",
       "category": "all_time"
     },
     {
       "rank": null,
-      "skill_name": "industrial-brutalist-ui",
-      "owner_repo": "leonxlnx/taste-skill",
+      "skill_name": "relight",
+      "owner_repo": "prime-skills/runcomfy-agent-skills",
       "installs": null,
-      "page_url": "https://skills.sh/leonxlnx/taste-skill/industrial-brutalist-ui",
+      "page_url": "https://skills.sh/prime-skills/runcomfy-agent-skills/relight",
       "category": "all_time"
     },
     {
       "rank": null,
-      "skill_name": "azure-rbac",
-      "owner_repo": "microsoft/azure-skills",
+      "skill_name": "video-outpainting",
+      "owner_repo": "prime-skills/runcomfy-agent-skills",
       "installs": null,
-      "page_url": "https://skills.sh/microsoft/azure-skills/azure-rbac",
+      "page_url": "https://skills.sh/prime-skills/runcomfy-agent-skills/video-outpainting",
       "category": "all_time"
     },
     {
@@ -1308,10 +1292,18 @@
     },
     {
       "rank": null,
-      "skill_name": "stitch-design-taste",
+      "skill_name": "industrial-brutalist-ui",
       "owner_repo": "leonxlnx/taste-skill",
       "installs": null,
-      "page_url": "https://skills.sh/leonxlnx/taste-skill/stitch-design-taste",
+      "page_url": "https://skills.sh/leonxlnx/taste-skill/industrial-brutalist-ui",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "azure-rbac",
+      "owner_repo": "microsoft/azure-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/microsoft/azure-skills/azure-rbac",
       "category": "all_time"
     },
     {
@@ -1320,6 +1312,14 @@
       "owner_repo": "emilkowalski/skills",
       "installs": null,
       "page_url": "https://skills.sh/emilkowalski/skills/apple-design",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "stitch-design-taste",
+      "owner_repo": "leonxlnx/taste-skill",
+      "installs": null,
+      "page_url": "https://skills.sh/leonxlnx/taste-skill/stitch-design-taste",
       "category": "all_time"
     },
     {
@@ -1348,18 +1348,18 @@
     },
     {
       "rank": null,
-      "skill_name": "image-to-code",
-      "owner_repo": "leonxlnx/taste-skill",
-      "installs": null,
-      "page_url": "https://skills.sh/leonxlnx/taste-skill/image-to-code",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
       "skill_name": "systematic-debugging",
       "owner_repo": "obra/superpowers",
       "installs": null,
       "page_url": "https://skills.sh/obra/superpowers/systematic-debugging",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "image-to-code",
+      "owner_repo": "leonxlnx/taste-skill",
+      "installs": null,
+      "page_url": "https://skills.sh/leonxlnx/taste-skill/image-to-code",
       "category": "all_time"
     },
     {
@@ -1380,6 +1380,14 @@
     },
     {
       "rank": null,
+      "skill_name": "remotion-license",
+      "owner_repo": "remotion-dev/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/remotion-dev/skills/remotion-license",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
       "skill_name": "imagegen-frontend-mobile",
       "owner_repo": "leonxlnx/taste-skill",
       "installs": null,
@@ -1396,10 +1404,18 @@
     },
     {
       "rank": null,
-      "skill_name": "remotion-license",
-      "owner_repo": "remotion-dev/skills",
+      "skill_name": "pr",
+      "owner_repo": "mattpocock/skills",
       "installs": null,
-      "page_url": "https://skills.sh/remotion-dev/skills/remotion-license",
+      "page_url": "https://skills.sh/mattpocock/skills/pr",
+      "category": "all_time"
+    },
+    {
+      "rank": null,
+      "skill_name": "animation-vocabulary",
+      "owner_repo": "emilkowalski/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/emilkowalski/skills/animation-vocabulary",
       "category": "all_time"
     },
     {
@@ -1408,14 +1424,6 @@
       "owner_repo": "larksuite/cli",
       "installs": null,
       "page_url": "https://skills.sh/larksuite/cli/lark-vc-agent",
-      "category": "all_time"
-    },
-    {
-      "rank": null,
-      "skill_name": "pr",
-      "owner_repo": "mattpocock/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/mattpocock/skills/pr",
       "category": "all_time"
     }
   ]
