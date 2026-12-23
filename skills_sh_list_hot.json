@@ -1,13 +1,797 @@
 {
-  "timestamp": "2026-12-22T13:27:02Z",
-  "count": 100,
+  "timestamp": "2026-12-23T13:02:59Z",
+  "count": 188,
   "rows": [
     {
       "rank": null,
-      "skill_name": "nextjs-server-actions",
-      "owner_repo": "buruviqis88/agent-skills-kit",
+      "skill_name": "find-skills",
+      "owner_repo": "vercel-labs/skills",
       "installs": null,
-      "page_url": "https://skills.sh/buruviqis88/agent-skills-kit/nextjs-server-actions",
+      "page_url": "https://skills.sh/vercel-labs/skills/find-skills",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "agent-browser",
+      "owner_repo": "vercel-labs/agent-browser",
+      "installs": null,
+      "page_url": "https://skills.sh/vercel-labs/agent-browser/agent-browser",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "hyperframes-cli",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/hyperframes-cli",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "hyperframes",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/hyperframes",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "media-use",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/media-use",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "grill-me",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/grill-me",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "hyperframes-registry",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/hyperframes-registry",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "grill-with-docs",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/grill-with-docs",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "frontend-design",
+      "owner_repo": "anthropics/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/anthropics/skills/frontend-design",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "setup-matt-pocock-skills",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/setup-matt-pocock-skills",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "remotion-best-practices",
+      "owner_repo": "remotion-dev/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/remotion-dev/skills/remotion-best-practices",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "domain-modeling",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/domain-modeling",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "web-design-guidelines",
+      "owner_repo": "vercel-labs/agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/vercel-labs/agent-skills/web-design-guidelines",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "vercel-react-best-practices",
+      "owner_repo": "vercel-labs/agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "hyperframes-animation",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/hyperframes-animation",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "implement",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/implement",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "ask-matt",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/ask-matt",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "to-spec",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/to-spec",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "microsoft-foundry",
+      "owner_repo": "microsoft/azure-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/microsoft/azure-skills/microsoft-foundry",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "to-tickets",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/to-tickets",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "wayfinder",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/wayfinder",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "azure-diagnostics",
+      "owner_repo": "microsoft/azure-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/microsoft/azure-skills/azure-diagnostics",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "azure-prepare",
+      "owner_repo": "microsoft/azure-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/microsoft/azure-skills/azure-prepare",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "research",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/research",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "azure-ai",
+      "owner_repo": "microsoft/azure-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/microsoft/azure-skills/azure-ai",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "hyperframes-core",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/hyperframes-core",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "design-taste-frontend",
+      "owner_repo": "leonxlnx/taste-skill",
+      "installs": null,
+      "page_url": "https://skills.sh/leonxlnx/taste-skill/design-taste-frontend",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "azure-messaging",
+      "owner_repo": "microsoft/azure-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/microsoft/azure-skills/azure-messaging",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "hyperframes-creative",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/hyperframes-creative",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "azure-compute",
+      "owner_repo": "microsoft/azure-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/microsoft/azure-skills/azure-compute",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "remotion-to-hyperframes",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/remotion-to-hyperframes",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "hyperframes-keyframes",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/hyperframes-keyframes",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "wizard",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/wizard",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "airunway-aks-setup",
+      "owner_repo": "microsoft/azure-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/microsoft/azure-skills/airunway-aks-setup",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "entra-agent-id",
+      "owner_repo": "microsoft/azure-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/microsoft/azure-skills/entra-agent-id",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "to-questionnaire",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/to-questionnaire",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "writing-for-agents",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/writing-for-agents",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "caveman",
+      "owner_repo": "juliusbrussee/caveman",
+      "installs": null,
+      "page_url": "https://skills.sh/juliusbrussee/caveman/caveman",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "slideshow",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/slideshow",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "azure-reliability",
+      "owner_repo": "microsoft/azure-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/microsoft/azure-skills/azure-reliability",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "hyperframes-audio",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/hyperframes-audio",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "general-video",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/general-video",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "google-agents-cli-adk-code",
+      "owner_repo": "google/agents-cli",
+      "installs": null,
+      "page_url": "https://skills.sh/google/agents-cli/google-agents-cli-adk-code",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "wait-what",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/wait-what",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "git-guardrails-claude-code",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/git-guardrails-claude-code",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "remotion-render",
+      "owner_repo": "remotion-dev/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/remotion-dev/skills/remotion-render",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "writing-beats",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/writing-beats",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "remotion-interactivity",
+      "owner_repo": "remotion-dev/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/remotion-dev/skills/remotion-interactivity",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "remotion-docs",
+      "owner_repo": "remotion-dev/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/remotion-dev/skills/remotion-docs",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "setup-pre-commit",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/setup-pre-commit",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "migrate-to-shoehorn",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/migrate-to-shoehorn",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "remotion-saas",
+      "owner_repo": "remotion-dev/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/remotion-dev/skills/remotion-saas",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "figma",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/figma",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "loop-me",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/loop-me",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "claude-handoff",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/claude-handoff",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "emil-design-eng",
+      "owner_repo": "emilkowalski/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/emilkowalski/skills/emil-design-eng",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "resolving-merge-conflicts",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/resolving-merge-conflicts",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "product-launch-video",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/product-launch-video",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "ui-ux-pro-max",
+      "owner_repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "installs": null,
+      "page_url": "https://skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "supabase-postgres-best-practices",
+      "owner_repo": "supabase/agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/supabase/agent-skills/supabase-postgres-best-practices",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "lark-doc",
+      "owner_repo": "larksuite/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/larksuite/cli/lark-doc",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "lark-base",
+      "owner_repo": "larksuite/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/larksuite/cli/lark-base",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "lark-shared",
+      "owner_repo": "larksuite/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/larksuite/cli/lark-shared",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "azure-app-onboard",
+      "owner_repo": "microsoft/azure-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/microsoft/azure-skills/azure-app-onboard",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "faceless-explainer",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/faceless-explainer",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "azure-app-onboard-prereq",
+      "owner_repo": "microsoft/azure-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/microsoft/azure-skills/azure-app-onboard-prereq",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "lark-drive",
+      "owner_repo": "larksuite/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/larksuite/cli/lark-drive",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "vercel-composition-patterns",
+      "owner_repo": "vercel-labs/agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/vercel-labs/agent-skills/vercel-composition-patterns",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "lark-im",
+      "owner_repo": "larksuite/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/larksuite/cli/lark-im",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "motion-graphics",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/motion-graphics",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "lark-mail",
+      "owner_repo": "larksuite/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/larksuite/cli/lark-mail",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "lark-event",
+      "owner_repo": "larksuite/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/larksuite/cli/lark-event",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "lark-contact",
+      "owner_repo": "larksuite/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/larksuite/cli/lark-contact",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "reverse-any-video",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/reverse-any-video",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "lark-workflow-meeting-summary",
+      "owner_repo": "larksuite/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/larksuite/cli/lark-workflow-meeting-summary",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "setup-ts-deep-modules",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/setup-ts-deep-modules",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "style-sampling",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/style-sampling",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "impeccable",
+      "owner_repo": "pbakaus/impeccable",
+      "installs": null,
+      "page_url": "https://skills.sh/pbakaus/impeccable/impeccable",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "prisma-client-api",
+      "owner_repo": "prisma/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/prisma/skills/prisma-client-api",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "prisma-database-setup",
+      "owner_repo": "prisma/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/prisma/skills/prisma-database-setup",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "prisma-cli",
+      "owner_repo": "prisma/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/prisma/skills/prisma-cli",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "python-appservice-deploy",
+      "owner_repo": "microsoft/azure-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/microsoft/azure-skills/python-appservice-deploy",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "lark-approval",
+      "owner_repo": "larksuite/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/larksuite/cli/lark-approval",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "retro",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/retro",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "prisma-postgres",
+      "owner_repo": "prisma/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/prisma/skills/prisma-postgres",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "implement-spec",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/implement-spec",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "lark-minutes",
+      "owner_repo": "larksuite/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/larksuite/cli/lark-minutes",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "lark-vc",
+      "owner_repo": "larksuite/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/larksuite/cli/lark-vc",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "caveman-compress",
+      "owner_repo": "juliusbrussee/caveman",
+      "installs": null,
+      "page_url": "https://skills.sh/juliusbrussee/caveman/caveman-compress",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "prisma-postgres-setup",
+      "owner_repo": "prisma/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/prisma/skills/prisma-postgres-setup",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "prisma-driver-adapter-implementation",
+      "owner_repo": "prisma/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/prisma/skills/prisma-driver-adapter-implementation",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "prisma-upgrade-v7",
+      "owner_repo": "prisma/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/prisma/skills/prisma-upgrade-v7",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "brainstorming",
+      "owner_repo": "obra/superpowers",
+      "installs": null,
+      "page_url": "https://skills.sh/obra/superpowers/brainstorming",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "caveman-commit",
+      "owner_repo": "juliusbrussee/caveman",
+      "installs": null,
+      "page_url": "https://skills.sh/juliusbrussee/caveman/caveman-commit",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "prisma-compute",
+      "owner_repo": "prisma/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/prisma/skills/prisma-compute",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "skill-creator",
+      "owner_repo": "anthropics/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/anthropics/skills/skill-creator",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "prisma-mongodb-upgrade",
+      "owner_repo": "prisma/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/prisma/skills/prisma-mongodb-upgrade",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "caveman-review",
+      "owner_repo": "juliusbrussee/caveman",
+      "installs": null,
+      "page_url": "https://skills.sh/juliusbrussee/caveman/caveman-review",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "lark-slides",
+      "owner_repo": "larksuite/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/larksuite/cli/lark-slides",
       "category": "hot"
     },
     {
@@ -20,786 +804,706 @@
     },
     {
       "rank": null,
-      "skill_name": "programmatic-seo",
-      "owner_repo": "iannuttall/seo-skills",
+      "skill_name": "caveman-help",
+      "owner_repo": "juliusbrussee/caveman",
       "installs": null,
-      "page_url": "https://skills.sh/iannuttall/seo-skills/programmatic-seo",
+      "page_url": "https://skills.sh/juliusbrussee/caveman/caveman-help",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "coderabbit-review",
-      "owner_repo": "coderabbitai/skills",
+      "skill_name": "high-end-visual-design",
+      "owner_repo": "leonxlnx/taste-skill",
       "installs": null,
-      "page_url": "https://skills.sh/coderabbitai/skills/coderabbit-review",
+      "page_url": "https://skills.sh/leonxlnx/taste-skill/high-end-visual-design",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "threejs-audio",
-      "owner_repo": "cloudai-x/threejs-skills",
+      "skill_name": "redesign-existing-projects",
+      "owner_repo": "leonxlnx/taste-skill",
       "installs": null,
-      "page_url": "https://skills.sh/cloudai-x/threejs-skills/threejs-audio",
+      "page_url": "https://skills.sh/leonxlnx/taste-skill/redesign-existing-projects",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "turborepo",
-      "owner_repo": "vercel/turborepo",
+      "skill_name": "embedded-captions",
+      "owner_repo": "heygen-com/hyperframes",
       "installs": null,
-      "page_url": "https://skills.sh/vercel/turborepo/turborepo",
+      "page_url": "https://skills.sh/heygen-com/hyperframes/embedded-captions",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "kie-chat-agents",
-      "owner_repo": "site/kie.ai",
+      "skill_name": "hyperframes-studio",
+      "owner_repo": "heygen-com/hyperframes",
       "installs": null,
-      "page_url": "https://skills.sh/site/kie.ai/kie-chat-agents",
+      "page_url": "https://skills.sh/heygen-com/hyperframes/hyperframes-studio",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "kie-models",
-      "owner_repo": "site/kie.ai",
+      "skill_name": "lark-okr",
+      "owner_repo": "larksuite/cli",
       "installs": null,
-      "page_url": "https://skills.sh/site/kie.ai/kie-models",
+      "page_url": "https://skills.sh/larksuite/cli/lark-okr",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "notion-api",
-      "owner_repo": "intellectronica/agent-skills",
+      "skill_name": "pr-to-video",
+      "owner_repo": "heygen-com/hyperframes",
       "installs": null,
-      "page_url": "https://skills.sh/intellectronica/agent-skills/notion-api",
+      "page_url": "https://skills.sh/heygen-com/hyperframes/pr-to-video",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "doc-coauthoring",
+      "skill_name": "lark-markdown",
+      "owner_repo": "larksuite/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/larksuite/cli/lark-markdown",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "minimalist-ui",
+      "owner_repo": "leonxlnx/taste-skill",
+      "installs": null,
+      "page_url": "https://skills.sh/leonxlnx/taste-skill/minimalist-ui",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "caveman-stats",
+      "owner_repo": "juliusbrussee/caveman",
+      "installs": null,
+      "page_url": "https://skills.sh/juliusbrussee/caveman/caveman-stats",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "music-to-video",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/music-to-video",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "cavecrew",
+      "owner_repo": "juliusbrussee/caveman",
+      "installs": null,
+      "page_url": "https://skills.sh/juliusbrussee/caveman/cavecrew",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "discover-azure-skills",
+      "owner_repo": "microsoft/azure-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/microsoft/azure-skills/discover-azure-skills",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "talking-head-recut",
+      "owner_repo": "heygen-com/hyperframes",
+      "installs": null,
+      "page_url": "https://skills.sh/heygen-com/hyperframes/talking-head-recut",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "full-output-enforcement",
+      "owner_repo": "leonxlnx/taste-skill",
+      "installs": null,
+      "page_url": "https://skills.sh/leonxlnx/taste-skill/full-output-enforcement",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "gpt-taste",
+      "owner_repo": "leonxlnx/taste-skill",
+      "installs": null,
+      "page_url": "https://skills.sh/leonxlnx/taste-skill/gpt-taste",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "review-animations",
+      "owner_repo": "emilkowalski/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/emilkowalski/skills/review-animations",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "supabase",
+      "owner_repo": "supabase/agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/supabase/agent-skills/supabase",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "industrial-brutalist-ui",
+      "owner_repo": "leonxlnx/taste-skill",
+      "installs": null,
+      "page_url": "https://skills.sh/leonxlnx/taste-skill/industrial-brutalist-ui",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "azure-rbac",
+      "owner_repo": "microsoft/azure-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/microsoft/azure-skills/azure-rbac",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "apple-design",
+      "owner_repo": "emilkowalski/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/emilkowalski/skills/apple-design",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "stitch-design-taste",
+      "owner_repo": "leonxlnx/taste-skill",
+      "installs": null,
+      "page_url": "https://skills.sh/leonxlnx/taste-skill/stitch-design-taste",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "brandkit",
+      "owner_repo": "leonxlnx/taste-skill",
+      "installs": null,
+      "page_url": "https://skills.sh/leonxlnx/taste-skill/brandkit",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "systematic-debugging",
+      "owner_repo": "obra/superpowers",
+      "installs": null,
+      "page_url": "https://skills.sh/obra/superpowers/systematic-debugging",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "image-to-code",
+      "owner_repo": "leonxlnx/taste-skill",
+      "installs": null,
+      "page_url": "https://skills.sh/leonxlnx/taste-skill/image-to-code",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "imagegen-frontend-web",
+      "owner_repo": "leonxlnx/taste-skill",
+      "installs": null,
+      "page_url": "https://skills.sh/leonxlnx/taste-skill/imagegen-frontend-web",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "remotion-license",
+      "owner_repo": "remotion-dev/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/remotion-dev/skills/remotion-license",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "imagegen-frontend-mobile",
+      "owner_repo": "leonxlnx/taste-skill",
+      "installs": null,
+      "page_url": "https://skills.sh/leonxlnx/taste-skill/imagegen-frontend-mobile",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "orca-cli",
+      "owner_repo": "stablyai/orca",
+      "installs": null,
+      "page_url": "https://skills.sh/stablyai/orca/orca-cli",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "pr",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/pr",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "animation-vocabulary",
+      "owner_repo": "emilkowalski/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/emilkowalski/skills/animation-vocabulary",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "lark-vc-agent",
+      "owner_repo": "larksuite/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/larksuite/cli/lark-vc-agent",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "orchestration",
+      "owner_repo": "stablyai/orca",
+      "installs": null,
+      "page_url": "https://skills.sh/stablyai/orca/orchestration",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "lark-apps",
+      "owner_repo": "larksuite/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/larksuite/cli/lark-apps",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "azure-cost",
+      "owner_repo": "microsoft/azure-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/microsoft/azure-skills/azure-cost",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "improve-animations",
+      "owner_repo": "emilkowalski/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/emilkowalski/skills/improve-animations",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "azure-hosted-copilot-sdk",
+      "owner_repo": "microsoft/azure-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/microsoft/azure-skills/azure-hosted-copilot-sdk",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "to-prd",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/to-prd",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "writing-plans",
+      "owner_repo": "obra/superpowers",
+      "installs": null,
+      "page_url": "https://skills.sh/obra/superpowers/writing-plans",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "neon-postgres",
+      "owner_repo": "neondatabase/agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/neondatabase/agent-skills/neon-postgres",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "to-issues",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/to-issues",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "find-animation-opportunities",
+      "owner_repo": "emilkowalski/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/emilkowalski/skills/find-animation-opportunities",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "design-taste-frontend-v1",
+      "owner_repo": "leonxlnx/taste-skill",
+      "installs": null,
+      "page_url": "https://skills.sh/leonxlnx/taste-skill/design-taste-frontend-v1",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "verification-before-completion",
+      "owner_repo": "obra/superpowers",
+      "installs": null,
+      "page_url": "https://skills.sh/obra/superpowers/verification-before-completion",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "vercel-react-native-skills",
+      "owner_repo": "vercel-labs/agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/vercel-labs/agent-skills/vercel-react-native-skills",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "animate",
+      "owner_repo": "emilkowalski/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/emilkowalski/skills/animate",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "pick-ui-library",
+      "owner_repo": "emilkowalski/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/emilkowalski/skills/pick-ui-library",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "higgsfield-generate",
+      "owner_repo": "higgsfield-ai/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/higgsfield-ai/skills/higgsfield-generate",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "writing-great-skills",
+      "owner_repo": "mattpocock/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/mattpocock/skills/writing-great-skills",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "executing-plans",
+      "owner_repo": "obra/superpowers",
+      "installs": null,
+      "page_url": "https://skills.sh/obra/superpowers/executing-plans",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "copywriting",
+      "owner_repo": "coreyhaines31/marketingskills",
+      "installs": null,
+      "page_url": "https://skills.sh/coreyhaines31/marketingskills/copywriting",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "prototype",
+      "owner_repo": "emilkowalski/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/emilkowalski/skills/prototype",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "neon",
+      "owner_repo": "neondatabase/agent-skills",
+      "installs": null,
+      "page_url": "https://skills.sh/neondatabase/agent-skills/neon",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "seo-audit",
+      "owner_repo": "coreyhaines31/marketingskills",
+      "installs": null,
+      "page_url": "https://skills.sh/coreyhaines31/marketingskills/seo-audit",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "subagent-driven-development",
+      "owner_repo": "obra/superpowers",
+      "installs": null,
+      "page_url": "https://skills.sh/obra/superpowers/subagent-driven-development",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "lark-note",
+      "owner_repo": "larksuite/cli",
+      "installs": null,
+      "page_url": "https://skills.sh/larksuite/cli/lark-note",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "wind-mcp-skill",
+      "owner_repo": "wind-alice/alicemarket",
+      "installs": null,
+      "page_url": "https://skills.sh/wind-alice/alicemarket/wind-mcp-skill",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "higgsfield-product-photoshoot",
+      "owner_repo": "higgsfield-ai/skills",
+      "installs": null,
+      "page_url": "https://skills.sh/higgsfield-ai/skills/higgsfield-product-photoshoot",
+      "category": "hot"
+    },
+    {
+      "rank": null,
+      "skill_name": "pptx",
       "owner_repo": "anthropics/skills",
       "installs": null,
-      "page_url": "https://skills.sh/anthropics/skills/doc-coauthoring",
+      "page_url": "https://skills.sh/anthropics/skills/pptx",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "angular-developer",
-      "owner_repo": "angular/skills",
+      "skill_name": "higgsfield-soul-id",
+      "owner_repo": "higgsfield-ai/skills",
       "installs": null,
-      "page_url": "https://skills.sh/angular/skills/angular-developer",
+      "page_url": "https://skills.sh/higgsfield-ai/skills/higgsfield-soul-id",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "create-auth",
-      "owner_repo": "better-auth/skills",
+      "skill_name": "higgsfield-marketplace-cards",
+      "owner_repo": "higgsfield-ai/skills",
       "installs": null,
-      "page_url": "https://skills.sh/better-auth/skills/create-auth",
+      "page_url": "https://skills.sh/higgsfield-ai/skills/higgsfield-marketplace-cards",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "portable-text-serialization",
-      "owner_repo": "sanity-io/agent-toolkit",
+      "skill_name": "receiving-code-review",
+      "owner_repo": "obra/superpowers",
       "installs": null,
-      "page_url": "https://skills.sh/sanity-io/agent-toolkit/portable-text-serialization",
+      "page_url": "https://skills.sh/obra/superpowers/receiving-code-review",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "redis-security",
-      "owner_repo": "redis/agent-skills",
+      "skill_name": "dispatching-parallel-agents",
+      "owner_repo": "obra/superpowers",
       "installs": null,
-      "page_url": "https://skills.sh/redis/agent-skills/redis-security",
+      "page_url": "https://skills.sh/obra/superpowers/dispatching-parallel-agents",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "content-modeling-best-practices",
-      "owner_repo": "sanity-io/agent-toolkit",
+      "skill_name": "writing-skills",
+      "owner_repo": "obra/superpowers",
       "installs": null,
-      "page_url": "https://skills.sh/sanity-io/agent-toolkit/content-modeling-best-practices",
+      "page_url": "https://skills.sh/obra/superpowers/writing-skills",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "redis-observability",
-      "owner_repo": "redis/agent-skills",
+      "skill_name": "shadcn",
+      "owner_repo": "shadcn/ui",
       "installs": null,
-      "page_url": "https://skills.sh/redis/agent-skills/redis-observability",
+      "page_url": "https://skills.sh/shadcn/ui/shadcn",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "redis-connections",
-      "owner_repo": "redis/agent-skills",
+      "skill_name": "using-git-worktrees",
+      "owner_repo": "obra/superpowers",
       "installs": null,
-      "page_url": "https://skills.sh/redis/agent-skills/redis-connections",
+      "page_url": "https://skills.sh/obra/superpowers/using-git-worktrees",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "add",
-      "owner_repo": "vercel/turborepo",
+      "skill_name": "finishing-a-development-branch",
+      "owner_repo": "obra/superpowers",
       "installs": null,
-      "page_url": "https://skills.sh/vercel/turborepo/add",
+      "page_url": "https://skills.sh/obra/superpowers/finishing-a-development-branch",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "sanity-studio-v7-migration",
-      "owner_repo": "sanity-io/agent-toolkit",
+      "skill_name": "ask-sonner",
+      "owner_repo": "emilkowalski/skills",
       "installs": null,
-      "page_url": "https://skills.sh/sanity-io/agent-toolkit/sanity-studio-v7-migration",
+      "page_url": "https://skills.sh/emilkowalski/skills/ask-sonner",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "redis-core",
-      "owner_repo": "redis/agent-skills",
+      "skill_name": "animate-expo",
+      "owner_repo": "emilkowalski/skills",
       "installs": null,
-      "page_url": "https://skills.sh/redis/agent-skills/redis-core",
+      "page_url": "https://skills.sh/emilkowalski/skills/animate-expo",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "sanity-studio-upgrade",
-      "owner_repo": "sanity-io/agent-toolkit",
+      "skill_name": "pdf",
+      "owner_repo": "anthropics/skills",
       "installs": null,
-      "page_url": "https://skills.sh/sanity-io/agent-toolkit/sanity-studio-upgrade",
+      "page_url": "https://skills.sh/anthropics/skills/pdf",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "portable-text-conversion",
-      "owner_repo": "sanity-io/agent-toolkit",
+      "skill_name": "playwright-cli",
+      "owner_repo": "microsoft/playwright-cli",
       "installs": null,
-      "page_url": "https://skills.sh/sanity-io/agent-toolkit/portable-text-conversion",
+      "page_url": "https://skills.sh/microsoft/playwright-cli/playwright-cli",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "sanity-form-component-suspense",
-      "owner_repo": "sanity-io/agent-toolkit",
+      "skill_name": "docx",
+      "owner_repo": "anthropics/skills",
       "installs": null,
-      "page_url": "https://skills.sh/sanity-io/agent-toolkit/sanity-form-component-suspense",
+      "page_url": "https://skills.sh/anthropics/skills/docx",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "two-factor-authentication-best-practices",
-      "owner_repo": "better-auth/skills",
+      "skill_name": "computer-use",
+      "owner_repo": "stablyai/orca",
       "installs": null,
-      "page_url": "https://skills.sh/better-auth/skills/two-factor-authentication-best-practices",
+      "page_url": "https://skills.sh/stablyai/orca/computer-use",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "sanity-singletons",
-      "owner_repo": "sanity-io/agent-toolkit",
+      "skill_name": "webapp-testing",
+      "owner_repo": "anthropics/skills",
       "installs": null,
-      "page_url": "https://skills.sh/sanity-io/agent-toolkit/sanity-singletons",
+      "page_url": "https://skills.sh/anthropics/skills/webapp-testing",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "find-docs",
-      "owner_repo": "upstash/context7",
+      "skill_name": "deploy-to-vercel",
+      "owner_repo": "vercel-labs/agent-skills",
       "installs": null,
-      "page_url": "https://skills.sh/upstash/context7/find-docs",
+      "page_url": "https://skills.sh/vercel-labs/agent-skills/deploy-to-vercel",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "ai-sdk",
-      "owner_repo": "vercel/ai",
+      "skill_name": "write-swift",
+      "owner_repo": "emilkowalski/skills",
       "installs": null,
-      "page_url": "https://skills.sh/vercel/ai/ai-sdk",
+      "page_url": "https://skills.sh/emilkowalski/skills/write-swift",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "next-bundle-optimizer",
-      "owner_repo": "vercel/next.js",
+      "skill_name": "vercel-react-view-transitions",
+      "owner_repo": "vercel-labs/agent-skills",
       "installs": null,
-      "page_url": "https://skills.sh/vercel/next.js/next-bundle-optimizer",
+      "page_url": "https://skills.sh/vercel-labs/agent-skills/vercel-react-view-transitions",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "ucp",
-      "owner_repo": "shopify/shopify-ai-toolkit",
+      "skill_name": "diagnose",
+      "owner_repo": "mattpocock/skills",
       "installs": null,
-      "page_url": "https://skills.sh/shopify/shopify-ai-toolkit/ucp",
+      "page_url": "https://skills.sh/mattpocock/skills/diagnose",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "motion",
-      "owner_repo": "motiondivision/ai-kit",
+      "skill_name": "sentry-cli",
+      "owner_repo": "sentry/dev",
       "installs": null,
-      "page_url": "https://skills.sh/motiondivision/ai-kit/motion",
+      "page_url": "https://skills.sh/sentry/dev/sentry-cli",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "heroui-migration",
-      "owner_repo": "heroui-inc/heroui",
+      "skill_name": "xlsx",
+      "owner_repo": "anthropics/skills",
       "installs": null,
-      "page_url": "https://skills.sh/heroui-inc/heroui/heroui-migration",
+      "page_url": "https://skills.sh/anthropics/skills/xlsx",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "shopify-hydrogen",
-      "owner_repo": "shopify/shopify-ai-toolkit",
+      "skill_name": "higgsfield-websites",
+      "owner_repo": "higgsfield-ai/skills",
       "installs": null,
-      "page_url": "https://skills.sh/shopify/shopify-ai-toolkit/shopify-hydrogen",
+      "page_url": "https://skills.sh/higgsfield-ai/skills/higgsfield-websites",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "shopify-pos-ui",
-      "owner_repo": "shopify/shopify-ai-toolkit",
+      "skill_name": "write-a-skill",
+      "owner_repo": "mattpocock/skills",
       "installs": null,
-      "page_url": "https://skills.sh/shopify/shopify-ai-toolkit/shopify-pos-ui",
+      "page_url": "https://skills.sh/mattpocock/skills/write-a-skill",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "aa-plain-language",
-      "owner_repo": "vaam-apps/aa-ssdlc",
+      "skill_name": "zoom-out",
+      "owner_repo": "mattpocock/skills",
       "installs": null,
-      "page_url": "https://skills.sh/vaam-apps/aa-ssdlc/aa-plain-language",
+      "page_url": "https://skills.sh/mattpocock/skills/zoom-out",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "heroui-react",
-      "owner_repo": "heroui-inc/heroui",
+      "skill_name": "remotion-elements",
+      "owner_repo": "remotion-dev/skills",
       "installs": null,
-      "page_url": "https://skills.sh/heroui-inc/heroui/heroui-react",
+      "page_url": "https://skills.sh/remotion-dev/skills/remotion-elements",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "shopify-app-store-review",
-      "owner_repo": "shopify/shopify-ai-toolkit",
+      "skill_name": "caveman",
+      "owner_repo": "mattpocock/skills",
       "installs": null,
-      "page_url": "https://skills.sh/shopify/shopify-ai-toolkit/shopify-app-store-review",
+      "page_url": "https://skills.sh/mattpocock/skills/caveman",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "aa-madr",
-      "owner_repo": "vaam-apps/aa-ssdlc",
+      "skill_name": "mobile-native",
+      "owner_repo": "emilkowalski/skills",
       "installs": null,
-      "page_url": "https://skills.sh/vaam-apps/aa-ssdlc/aa-madr",
+      "page_url": "https://skills.sh/emilkowalski/skills/mobile-native",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "redis-clustering",
-      "owner_repo": "redis/agent-skills",
+      "skill_name": "higgsfield-video-explainer",
+      "owner_repo": "higgsfield-ai/skills",
       "installs": null,
-      "page_url": "https://skills.sh/redis/agent-skills/redis-clustering",
+      "page_url": "https://skills.sh/higgsfield-ai/skills/higgsfield-video-explainer",
       "category": "hot"
     },
     {
       "rank": null,
-      "skill_name": "competitor-analysis",
-      "owner_repo": "every-app/open-seo",
+      "skill_name": "design-an-interface",
+      "owner_repo": "mattpocock/skills",
       "installs": null,
-      "page_url": "https://skills.sh/every-app/open-seo/competitor-analysis",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "shopify-functions",
-      "owner_repo": "shopify/shopify-ai-toolkit",
-      "installs": null,
-      "page_url": "https://skills.sh/shopify/shopify-ai-toolkit/shopify-functions",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "aa-context-budget",
-      "owner_repo": "vaam-apps/aa-ssdlc",
-      "installs": null,
-      "page_url": "https://skills.sh/vaam-apps/aa-ssdlc/aa-context-budget",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "investigate-metric",
-      "owner_repo": "posthog/posthog",
-      "installs": null,
-      "page_url": "https://skills.sh/posthog/posthog/investigate-metric",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "shopify-customer",
-      "owner_repo": "shopify/shopify-ai-toolkit",
-      "installs": null,
-      "page_url": "https://skills.sh/shopify/shopify-ai-toolkit/shopify-customer",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "exploring-live-traffic",
-      "owner_repo": "posthog/posthog",
-      "installs": null,
-      "page_url": "https://skills.sh/posthog/posthog/exploring-live-traffic",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "deepline",
-      "owner_repo": "site/code.deepline.com",
-      "installs": null,
-      "page_url": "https://skills.sh/site/code.deepline.com/deepline",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "channex-pms-integration",
-      "owner_repo": "daviesevan-svg/channex-claude-skill",
-      "installs": null,
-      "page_url": "https://skills.sh/daviesevan-svg/channex-claude-skill/channex-pms-integration",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "sentry-get-started",
-      "owner_repo": "getsentry/sentry-for-ai",
-      "installs": null,
-      "page_url": "https://skills.sh/getsentry/sentry-for-ai/sentry-get-started",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "sentry-fix-stack-traces",
-      "owner_repo": "getsentry/sentry-for-ai",
-      "installs": null,
-      "page_url": "https://skills.sh/getsentry/sentry-for-ai/sentry-fix-stack-traces",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "aa-hexagonal",
-      "owner_repo": "vaam-apps/aa-ssdlc",
-      "installs": null,
-      "page_url": "https://skills.sh/vaam-apps/aa-ssdlc/aa-hexagonal",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "ai-visibility-audit",
-      "owner_repo": "every-app/open-seo",
-      "installs": null,
-      "page_url": "https://skills.sh/every-app/open-seo/ai-visibility-audit",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "aa-c4",
-      "owner_repo": "vaam-apps/aa-ssdlc",
-      "installs": null,
-      "page_url": "https://skills.sh/vaam-apps/aa-ssdlc/aa-c4",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "nestjs-feature",
-      "owner_repo": "nestjs/agent-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/nestjs/agent-skills/nestjs-feature",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "shopify-polaris-admin-extensions",
-      "owner_repo": "shopify/shopify-ai-toolkit",
-      "installs": null,
-      "page_url": "https://skills.sh/shopify/shopify-ai-toolkit/shopify-polaris-admin-extensions",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "sentry-debug-issue",
-      "owner_repo": "getsentry/sentry-for-ai",
-      "installs": null,
-      "page_url": "https://skills.sh/getsentry/sentry-for-ai/sentry-debug-issue",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "seo-coach",
-      "owner_repo": "every-app/open-seo",
-      "installs": null,
-      "page_url": "https://skills.sh/every-app/open-seo/seo-coach",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "home-assistant-best-practices",
-      "owner_repo": "homeassistant-ai/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/homeassistant-ai/skills/home-assistant-best-practices",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "competitive-landscape",
-      "owner_repo": "every-app/open-seo",
-      "installs": null,
-      "page_url": "https://skills.sh/every-app/open-seo/competitive-landscape",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "blume-update-docs",
-      "owner_repo": "haydenbleasel/blume",
-      "installs": null,
-      "page_url": "https://skills.sh/haydenbleasel/blume/blume-update-docs",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "aa-kpis",
-      "owner_repo": "vaam-apps/aa-ssdlc",
-      "installs": null,
-      "page_url": "https://skills.sh/vaam-apps/aa-ssdlc/aa-kpis",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "blume",
-      "owner_repo": "haydenbleasel/blume",
-      "installs": null,
-      "page_url": "https://skills.sh/haydenbleasel/blume/blume",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "add-agent-memory",
-      "owner_repo": "redis/agent-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/redis/agent-skills/add-agent-memory",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "querying-posthog-data",
-      "owner_repo": "posthog/posthog",
-      "installs": null,
-      "page_url": "https://skills.sh/posthog/posthog/querying-posthog-data",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "aa-arc42",
-      "owner_repo": "vaam-apps/aa-ssdlc",
-      "installs": null,
-      "page_url": "https://skills.sh/vaam-apps/aa-ssdlc/aa-arc42",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "shopify-polaris-app-home",
-      "owner_repo": "shopify/shopify-ai-toolkit",
-      "installs": null,
-      "page_url": "https://skills.sh/shopify/shopify-ai-toolkit/shopify-polaris-app-home",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "keyword-research",
-      "owner_repo": "every-app/open-seo",
-      "installs": null,
-      "page_url": "https://skills.sh/every-app/open-seo/keyword-research",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "seo-report",
-      "owner_repo": "every-app/open-seo",
-      "installs": null,
-      "page_url": "https://skills.sh/every-app/open-seo/seo-report",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "shopify-onboarding-merchant",
-      "owner_repo": "shopify/shopify-ai-toolkit",
-      "installs": null,
-      "page_url": "https://skills.sh/shopify/shopify-ai-toolkit/shopify-onboarding-merchant",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "email-and-password-best-practices",
-      "owner_repo": "better-auth/skills",
-      "installs": null,
-      "page_url": "https://skills.sh/better-auth/skills/email-and-password-best-practices",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "keyword-clustering",
-      "owner_repo": "every-app/open-seo",
-      "installs": null,
-      "page_url": "https://skills.sh/every-app/open-seo/keyword-clustering",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "shopify-shopifyql",
-      "owner_repo": "shopify/shopify-ai-toolkit",
-      "installs": null,
-      "page_url": "https://skills.sh/shopify/shopify-ai-toolkit/shopify-shopifyql",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "seo-project-setup",
-      "owner_repo": "every-app/open-seo",
-      "installs": null,
-      "page_url": "https://skills.sh/every-app/open-seo/seo-project-setup",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "shopify-polaris-customer-account-extensions",
-      "owner_repo": "shopify/shopify-ai-toolkit",
-      "installs": null,
-      "page_url": "https://skills.sh/shopify/shopify-ai-toolkit/shopify-polaris-customer-account-extensions",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "aa-diataxis",
-      "owner_repo": "vaam-apps/aa-ssdlc",
-      "installs": null,
-      "page_url": "https://skills.sh/vaam-apps/aa-ssdlc/aa-diataxis",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "shopify-custom-data",
-      "owner_repo": "shopify/shopify-ai-toolkit",
-      "installs": null,
-      "page_url": "https://skills.sh/shopify/shopify-ai-toolkit/shopify-custom-data",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "performance-audit",
-      "owner_repo": "motiondivision/ai-kit",
-      "installs": null,
-      "page_url": "https://skills.sh/motiondivision/ai-kit/performance-audit",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "shopify-liquid",
-      "owner_repo": "shopify/shopify-ai-toolkit",
-      "installs": null,
-      "page_url": "https://skills.sh/shopify/shopify-ai-toolkit/shopify-liquid",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "simple-issue-description",
-      "owner_repo": "every-app/open-seo",
-      "installs": null,
-      "page_url": "https://skills.sh/every-app/open-seo/simple-issue-description",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "x",
-      "owner_repo": "site/docs.x.com",
-      "installs": null,
-      "page_url": "https://skills.sh/site/docs.x.com/x",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "aa-change-record",
-      "owner_repo": "vaam-apps/aa-ssdlc",
-      "installs": null,
-      "page_url": "https://skills.sh/vaam-apps/aa-ssdlc/aa-change-record",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "shopify-use-shopify-cli",
-      "owner_repo": "shopify/shopify-ai-toolkit",
-      "installs": null,
-      "page_url": "https://skills.sh/shopify/shopify-ai-toolkit/shopify-use-shopify-cli",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "sanity-live-cache-components",
-      "owner_repo": "sanity-io/next-sanity",
-      "installs": null,
-      "page_url": "https://skills.sh/sanity-io/next-sanity/sanity-live-cache-components",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "shopify-partner",
-      "owner_repo": "shopify/shopify-ai-toolkit",
-      "installs": null,
-      "page_url": "https://skills.sh/shopify/shopify-ai-toolkit/shopify-partner",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "shopify-app-pricing",
-      "owner_repo": "shopify/shopify-ai-toolkit",
-      "installs": null,
-      "page_url": "https://skills.sh/shopify/shopify-ai-toolkit/shopify-app-pricing",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "streamdown",
-      "owner_repo": "vercel/streamdown",
-      "installs": null,
-      "page_url": "https://skills.sh/vercel/streamdown/streamdown",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "nestjs-production",
-      "owner_repo": "nestjs/agent-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/nestjs/agent-skills/nestjs-production",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "nestjs-auth",
-      "owner_repo": "nestjs/agent-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/nestjs/agent-skills/nestjs-auth",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "aa-docs-revamp",
-      "owner_repo": "vaam-apps/aa-ssdlc",
-      "installs": null,
-      "page_url": "https://skills.sh/vaam-apps/aa-ssdlc/aa-docs-revamp",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "shopify-storefront-graphql",
-      "owner_repo": "shopify/shopify-ai-toolkit",
-      "installs": null,
-      "page_url": "https://skills.sh/shopify/shopify-ai-toolkit/shopify-storefront-graphql",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "e2e",
-      "owner_repo": "e2e-inc/e2e",
-      "installs": null,
-      "page_url": "https://skills.sh/e2e-inc/e2e/e2e",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "aa-ssdlc",
-      "owner_repo": "vaam-apps/aa-ssdlc",
-      "installs": null,
-      "page_url": "https://skills.sh/vaam-apps/aa-ssdlc/aa-ssdlc",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "formatting-insight-axes",
-      "owner_repo": "posthog/posthog",
-      "installs": null,
-      "page_url": "https://skills.sh/posthog/posthog/formatting-insight-axes",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "managing-path-cleaning-rules",
-      "owner_repo": "posthog/posthog",
-      "installs": null,
-      "page_url": "https://skills.sh/posthog/posthog/managing-path-cleaning-rules",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "local-seo",
-      "owner_repo": "every-app/open-seo",
-      "installs": null,
-      "page_url": "https://skills.sh/every-app/open-seo/local-seo",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "oauth",
-      "owner_repo": "vercel-labs/portless",
-      "installs": null,
-      "page_url": "https://skills.sh/vercel-labs/portless/oauth",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "nestjs-data",
-      "owner_repo": "nestjs/agent-skills",
-      "installs": null,
-      "page_url": "https://skills.sh/nestjs/agent-skills/nestjs-data",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "context7-docs",
-      "owner_repo": "upstash/context7",
-      "installs": null,
-      "page_url": "https://skills.sh/upstash/context7/context7-docs",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "aa-threat-note",
-      "owner_repo": "vaam-apps/aa-ssdlc",
-      "installs": null,
-      "page_url": "https://skills.sh/vaam-apps/aa-ssdlc/aa-threat-note",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "upgrade",
-      "owner_repo": "motiondivision/ai-kit",
-      "installs": null,
-      "page_url": "https://skills.sh/motiondivision/ai-kit/upgrade",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "sentry-instrument",
-      "owner_repo": "getsentry/sentry-for-ai",
-      "installs": null,
-      "page_url": "https://skills.sh/getsentry/sentry-for-ai/sentry-instrument",
-      "category": "hot"
-    },
-    {
-      "rank": null,
-      "skill_name": "ai-elements",
-      "owner_repo": "vercel/ai-elements",
-      "installs": null,
-      "page_url": "https://skills.sh/vercel/ai-elements/ai-elements",
+      "page_url": "https://skills.sh/mattpocock/skills/design-an-interface",
       "category": "hot"
     }
   ]
